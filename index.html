@@ -3,110 +3,188 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Home Visual | Visualizzazione architettonica, Real Estate e BIM</title>
-<meta name="description" content="Visualizzazione architettonica per chi vende immobili e per chi li progetta: Real Estate (staging virtuale, video e tour) e BIM (modelli e rappresentazioni tecniche).">
+<title>Home Visual | Valorizza i tuoi immobili</title>
+<meta name="description" content="Virtual staging, video immobiliari, tour interattivi e assonometrie per agenzie, imprese di costruzione e sviluppatori.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="index.html" aria-label="Home Visual, home">
+  <a class="brand" href="#top" aria-label="Home Visual">
     <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 23V9l10-6 10 6v14z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 2.4"/><path d="M13 23V12h10v11z" fill="currentColor"/></svg>
     <span>Home Visual</span>
   </a>
-  <nav aria-label="Sezioni">
-    <a href="immobili.html">Real Estate</a>
-    <a href="bim.html">BIM</a>
-    <a class="cta-small" href="#catalogo" data-evento="cta_catalogo_header"><span class="d">Richiedi il catalogo</span><span class="m">Catalogo</span></a>
+  <nav data-i18n-aria="nav_aria">
+    <a class="hide-m" href="#servizi" data-i18n="nav_services"></a>
+    <a href="#offerta" data-i18n="nav_offer"></a>
+    <a class="hide-m" href="#come" data-i18n="nav_how"></a>
+    <a href="#contatti" data-i18n="nav_contact"></a>
+    <span class="lang" role="group" aria-label="Lingua / Language">
+      <button type="button" data-lang="it" aria-pressed="true">IT</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </span>
   </nav>
 </header>
 
-<main>
+<main id="top">
 <section class="hero">
-  <div class="hero-copy">
-    <h1>Una nuova dimensione per l'architettura.</h1>
-    <p class="lead">Trasformiamo immobili e progetti in esperienze visive capaci di comunicare, valorizzare e coinvolgere.</p>
-    <div class="hero-actions">
-      <a class="btn" href="immobili.html">Real Estate</a>
-      <a class="btn-ghost" href="bim.html">BIM</a>
+  <div class="hero-t">
+    <p class="eye" data-i18n="hero_eye"></p>
+    <h1><span data-i18n="hero_h1a"></span><span class="l" data-i18n="hero_h1b"></span></h1>
+    <p class="lead" data-i18n="hero_lead"></p>
+    <p class="for" data-i18n="hero_for"></p>
+    <div class="azioni">
+      <a class="btn" href="#offerta" data-i18n="hero_cta1"></a>
+      <a class="btn-g" href="#contatti" data-interesse="prova" data-i18n="hero_cta2"></a>
     </div>
   </div>
-  <div class="phones" role="group" aria-label="Due video verticali di esempio">
-    <div class="phone p1"><video src="media/reel-arredi-crescono.mp4" poster="media/reel-arredi-crescono.jpg" muted loop playsinline preload="none" data-autoplay aria-label="Esempio: gli arredi compaiono in una stanza vuota"></video></div>
-    <div class="phone p2"><video src="media/reel-tour.mp4" poster="media/reel-tour.jpg" muted loop playsinline preload="none" data-autoplay aria-label="Esempio: walkthrough in un appartamento"></video></div>
+  <div class="hero-i" role="img" data-i18n-aria="hero_img">
+    <img src="img/arredata.jpg" alt="">
+    <img class="v" src="img/vuota.jpg" alt="">
+    <span class="linea"></span>
+    <span class="tag a" data-i18n="before"></span><span class="tag b" data-i18n="after"></span>
   </div>
 </section>
 
-<section class="blocco" style="padding-top:0">
-  <div class="porte">
-    <a class="porta" href="immobili.html" data-evento="porta_realestate">
-      <div class="porta-img">
-        <img src="img/arredata.jpg" alt="Soggiorno arredato">
-        <img class="metà" src="img/vuota.jpg" alt="">
-        <span class="filo"></span>
-      </div>
-      <div class="porta-testo">
-        <h2>Real Estate</h2>
-        <span class="slogan">Visuals that sell</span>
-        <p>Soluzioni visive per valorizzare gli immobili e supportarne la commercializzazione. Per agenzie, imprese e sviluppatori.</p>
-        <span class="vai">Esplora i servizi</span>
-      </div>
-    </a>
-    <a class="porta" href="bim.html" data-evento="porta_bim">
-      <div class="porta-img bim">
-        <img src="img/treviso-sezione.jpg" alt="Modello BIM sezionato di un complesso esistente a Treviso">
-      </div>
-      <div class="porta-testo">
-        <h2>BIM</h2>
-        <span class="slogan">Making complexity visible</span>
-        <p>Visualizzazione digitale per comunicare l'architettura, gli impianti e la complessità costruttiva.</p>
-        <span class="vai">Esplora i progetti</span>
-      </div>
-    </a>
+<section class="sez" id="servizi">
+  <div class="testa">
+    <p class="eye" data-i18n="svc_eye"></p>
+    <h2><span data-i18n="svc_h2a"></span> <span class="l" data-i18n="svc_h2b"></span></h2>
+    <p class="lead" data-i18n="svc_lead"></p>
   </div>
-  <p class="nota" style="margin-top:1.2rem">Dalla comunicazione tecnica del progetto alla valorizzazione commerciale dell'immobile.</p>
+
+  <div class="demo" id="home">
+    <div class="demo-t">
+      <p class="num"><b>01</b>Visual Home</p>
+      <h2 data-i18n="s1_h"></h2>
+      <p data-i18n="s1_p"></p>
+      <p class="piccolo" data-i18n="s1_n"></p>
+    </div>
+    <div>
+      <div class="ba" id="ba" role="group" data-i18n-aria="ba_aria">
+        <img src="img/arredata.jpg" alt="" data-i18n-alt="alt_furnished">
+        <img class="prima" src="img/vuota.jpg" alt="" data-i18n-alt="alt_empty">
+        <span class="et a" data-i18n="before"></span><span class="et b" data-i18n="after"></span>
+        <span class="manico"></span>
+        <input type="range" min="0" max="100" value="50" data-i18n-aria="ba_range">
+      </div>
+    </div>
+  </div>
+
+  <div class="demo" id="motion">
+    <div class="demo-t">
+      <p class="num"><b>02</b>Visual Motion</p>
+      <h2 data-i18n="s2_h"></h2>
+      <p data-i18n="s2_p"></p>
+    </div>
+    <div class="stage">
+      <div class="scelte" role="group" data-i18n-aria="fx_aria">
+        <button type="button" class="scelta" aria-pressed="true" data-src="media/reel-arredi-crescono.mp4" data-poster="media/reel-arredi-crescono.jpg" data-i18n="fx1"></button>
+        <button type="button" class="scelta" aria-pressed="false" data-src="media/materializzazione.mp4" data-poster="media/materializzazione.jpg" data-i18n="fx2"></button>
+      </div>
+      <div class="phone" id="stage-motion"><video src="media/reel-arredi-crescono.mp4" poster="media/reel-arredi-crescono.jpg" muted loop playsinline preload="none" data-i18n-aria="s2_vid"></video></div>
+    </div>
+  </div>
+
+  <div class="demo" id="tour">
+    <div class="demo-t">
+      <p class="num"><b>03</b>Visual Tour</p>
+      <h2 data-i18n="s3_h"></h2>
+      <p data-i18n="s3_p"></p>
+    </div>
+    <div class="stage">
+      <div class="phone"><video src="media/reel-tour.mp4" poster="media/reel-tour.jpg" muted loop playsinline preload="none" data-autoplay data-i18n-aria="s3_vid"></video></div>
+    </div>
+  </div>
+
+  <div class="demo" id="clic">
+    <div class="demo-t">
+      <p class="num"><b>04</b>Visual Tour · Interactive</p>
+      <h2 data-i18n="s4_h"></h2>
+      <p data-i18n="s4_p"></p>
+      <p class="piccolo" data-i18n="s4_n"></p>
+    </div>
+    <div>
+      <div class="tour" id="tour-clic" role="group" data-i18n-aria="tour_aria">
+        <img id="t-img" alt="">
+        <video id="t-vid" muted playsinline preload="metadata" aria-hidden="true"></video>
+        <span class="nome" id="t-nome" aria-live="polite"></span>
+        <div id="t-hs"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="demo" id="assonometria">
+    <div class="demo-t">
+      <p class="num"><b>05</b>Visual 3D</p>
+      <h2 data-i18n="s5_h"></h2>
+      <p data-i18n="s5_p"></p>
+      <p class="piccolo" data-i18n="s5_n"></p>
+    </div>
+    <div class="libera"><img src="img/assonometria.jpg" alt="" data-i18n-alt="alt_axo" width="1800" height="1344" loading="lazy"></div>
+  </div>
 </section>
 
-<section class="blocco chiusura" id="contatti">
-  <div>
-    <h2>Scopri come possiamo valorizzare il tuo progetto.</h2>
-    <p>Ricevi la presentazione dei servizi e dei pacchetti dedicati ai professionisti.</p>
-  </div>
-  <div class="contatto">
-    <a class="btn" href="#catalogo" data-evento="cta_catalogo_chiusura">Richiedi il catalogo</a>
-    <a class="btn-ghost" href="immobili.html#prova" data-evento="cta_prova_gratuita">Scopri la prova gratuita</a>
-    <p class="piccolo">Arch. Angelo Larecchiuta · Architetto e specialista BIM</p>
+<section class="offerta" id="offerta">
+  <div class="in">
+    <p class="eye" data-i18n="of_eye"></p>
+    <h2 style="margin-top:1rem"><span data-i18n="of_h2a"></span> <span class="l" data-i18n="of_h2b"></span></h2>
+    <p class="lead" style="margin-top:1rem" data-i18n="of_lead"></p>
+    <div class="tabs" role="tablist" id="tabs" data-i18n-aria="of_tabs"></div>
+    <div id="pannello" role="tabpanel" aria-live="polite"></div>
+    <div class="extra">
+      <div><h3 data-i18n="of_free_h"></h3><p data-i18n="of_free_p"></p></div>
+      <div><h3 data-i18n="of_same_h"></h3><p data-i18n="of_same_p"></p></div>
+    </div>
+    <p class="piccolo" style="margin-top:1.6rem" data-i18n="of_note"></p>
+    <div class="azioni" style="margin-top:1.6rem">
+      <a class="btn" style="background:#F2EFEA;color:var(--night);border-color:#F2EFEA" href="#contatti" data-i18n="of_cta"></a>
+    </div>
   </div>
 </section>
-<section class="blocco form-sez" id="catalogo" aria-labelledby="t-cat">
-  <div class="form-intro">
-    <h2 id="t-cat">Richiedi il catalogo.</h2>
-    <p>Il catalogo con servizi e pacchetti è riservato ai professionisti. Compila il modulo e lo riceverai appena il servizio sarà attivo.</p>
-    <p class="piccolo">Modulo dimostrativo: in questa versione locale nessun dato viene salvato o inviato.</p>
+
+<section class="sez" id="come">
+  <div class="testa">
+    <p class="eye" data-i18n="how_eye"></p>
+    <h2 data-i18n="how_h"></h2>
   </div>
-  <form class="modulo" id="modulo-catalogo" novalidate>
-    <div class="campo"><label for="f-nome">Nome e cognome</label><input id="f-nome" name="nome" type="text" autocomplete="name" required></div>
-    <div class="campo"><label for="f-azienda">Azienda o studio</label><input id="f-azienda" name="azienda" type="text" autocomplete="organization" required></div>
-    <div class="campo"><label for="f-email">Email professionale</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-    <div class="campo"><label for="f-tel">Telefono <span class="fac">(facoltativo)</span></label><input id="f-tel" name="telefono" type="tel" autocomplete="tel"></div>
-    <div class="campo"><label for="f-sett">Settore</label>
-      <select id="f-sett" name="settore" required><option value="">Scegli</option><option>Agenzia immobiliare</option><option>Impresa di costruzione</option><option>Sviluppatore immobiliare</option><option>Studio di architettura o ingegneria</option><option>Altro</option></select></div>
-    <div class="campo"><label for="f-int">Interesse <span class="fac">(facoltativo)</span></label>
-      <select id="f-int" name="interesse"><option value="">Nessuna preferenza</option><option value="realestate">Real Estate</option><option value="bim">BIM</option><option value="prova">Prova gratuita su una mia foto</option></select></div>
-    <div class="check"><input id="f-priv" name="privacy" type="checkbox" required><label for="f-priv">Ho letto l'informativa sulla privacy (testo da redigere prima della pubblicazione).</label></div>
-    <div class="check"><input id="f-mkt" name="marketing" type="checkbox"><label for="f-mkt">Acconsento a ricevere aggiornamenti sui servizi <span class="fac">(facoltativo)</span>.</label></div>
-    <div class="invio"><button class="btn" type="submit" data-evento="catalog_request_submit">Richiedi il catalogo</button></div>
-    <p class="stato" id="stato-modulo" role="status" aria-live="polite"></p>
+  <ol class="passi">
+    <li><h3 data-i18n="how1_h"></h3><p data-i18n="how1_p"></p></li>
+    <li><h3 data-i18n="how2_h"></h3><p data-i18n="how2_p"></p></li>
+    <li><h3 data-i18n="how3_h"></h3><p data-i18n="how3_p"></p></li>
+  </ol>
+</section>
+
+<section class="sez panel" id="contatti"><div class="in form-g">
+  <div class="tx">
+    <p class="eye" data-i18n="ct_eye"></p>
+    <h2 data-i18n="ct_h"></h2>
+    <p class="lead" data-i18n="ct_p"></p>
+    <p class="piccolo" data-i18n="ct_demo"></p>
+    <p class="piccolo">Arch. Angelo Larecchiuta</p>
+  </div>
+  <form class="modulo" id="modulo" novalidate>
+    <div class="campo"><label for="f-nome" data-i18n="f_name"></label><input id="f-nome" name="nome" type="text" autocomplete="name" required></div>
+    <div class="campo"><label for="f-az" data-i18n="f_company"></label><input id="f-az" name="azienda" type="text" autocomplete="organization" required></div>
+    <div class="campo"><label for="f-mail" data-i18n="f_email"></label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
+    <div class="campo"><label for="f-tel"><span data-i18n="f_phone"></span> <span class="fac" data-i18n="f_opt"></span></label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+    <div class="campo"><label for="f-set" data-i18n="f_sector"></label>
+      <select id="f-set" name="settore" required></select></div>
+    <div class="campo"><label for="f-int"><span data-i18n="f_interest"></span> <span class="fac" data-i18n="f_opt"></span></label>
+      <select id="f-int" name="interesse"></select></div>
+    <div class="check"><input id="f-priv" name="privacy" type="checkbox" required><label for="f-priv" data-i18n="f_privacy"></label></div>
+    <div class="invio"><button class="btn" type="submit" data-i18n="f_send"></button></div>
+    <p class="stato" id="stato" role="status" aria-live="polite"></p>
   </form>
-</section>
+</div></section>
 </main>
 
 <footer class="piede">
-  <span>Home Visual · versione locale di lavoro</span>
-  <span>Le immagini arredate sono arredate virtualmente.</span>
+  <span><b>Home Visual</b> · Real Estate</span>
+  <span data-i18n="foot_note"></span>
 </footer>
-<script src="common.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
