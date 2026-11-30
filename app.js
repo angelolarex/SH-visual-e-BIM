@@ -5,6 +5,7 @@ var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ======================= LISTINO (provvisorio) ======================= */
 var QTA=[1,3,5];
+var SHOW_PRICES=false; /* true = mostra i prezzi sul sito; false = solo nel PDF inviato */
 var SERV=[
  {id:'home',  prezzi:[19,35,45],  st:'val'},
  {id:'motion',prezzi:[39,79,99],  st:'val'},
@@ -17,13 +18,13 @@ var T={
 it:{
  title:'Home Visual | Valorizza i tuoi immobili',
  desc:'Virtual staging, video immobiliari, tour interattivi e assonometrie per agenzie, imprese di costruzione e sviluppatori.',
- nav_aria:'Sezioni',nav_services:'Servizi',nav_offer:'Offerta',nav_how:'Come funziona',nav_contact:'Contatti',
+ nav_aria:'Sezioni',nav_home:'Home',nav_contact:'Contatti',
  hero_eye:'Visual per il Real Estate',
  hero_h1a:'Valorizza i tuoi immobili.',hero_h1b:'Aumenta le tue opportunità di vendita.',
  hero_lead:'Aiutiamo agenzie immobiliari, imprese di costruzione e sviluppatori a vendere attraverso immagini, video ed esperienze interattive che trasformano il potenziale di ogni immobile in qualcosa di visibile.',
  hero_for:'Per agenzie immobiliari, imprese di costruzione e sviluppatori.',
  hero_cta1:'Scopri l\'offerta',hero_cta2:'Primo render gratuito',
- hero_img:'Lo stesso soggiorno, prima vuoto e poi arredato',before:'Prima',after:'Dopo',
+ hero_img:'Animazione: una stanza vuota che si arreda',before:'Prima',after:'Dopo',hero_a:'Vuoto',hero_b:'Arredato virtualmente',
  svc_eye:'Servizi',svc_h2a:'Quattro modi',svc_h2b:'per far vedere il potenziale.',
  svc_lead:'Dallo spazio vuoto all\'ambiente da vivere: contenuti pronti per annunci, social e campagne.',
  s1_h:'Trasforma uno spazio vuoto in un ambiente da vivere.',
@@ -48,7 +49,7 @@ it:{
  s5_n:'Esempio illustrativo: geometrie e misure sono indicative. Per una rappresentazione in scala occorrono una planimetria quotata o un modello e una verifica geometrica.',
  alt_axo:'Assonometria senza tetto di un appartamento con soggiorno e sala da pranzo arredati',
  of_eye:'Offerta',of_h2a:'Scegli il pacchetto',of_h2b:'più adatto alla tua commessa.',
- of_lead:'Quattro servizi, tre formati. Più immobili ordini per la stessa commessa, meno paghi per ciascuno.',
+ of_lead:'Quattro servizi, tre formati. Più immobili ordini per la stessa commessa, meno costa ciascuno. Il listino completo ti arriva in PDF con il preventivo.',pk_one:'Singolo',pk_pack:'Pacchetto',pk_less:'Costo unitario più basso',pk_pdf:'Prezzo nel listino PDF',
  of_tabs:'Servizi',
  sv_home:'Visual Home',sv_motion:'Visual Motion',sv_tour:'Visual Tour',sv_tre_d:'Visual 3D',
  d_home:'Staging virtuale della foto, prima/dopo e slider verticale interattivo.',
@@ -60,8 +61,8 @@ it:{
  each:'cad.',single:'Singolo',vs:'vs singoli',best:'Più conveniente',
  of_free_h:'Primo render gratuito',of_free_p:'Una foto, una sola volta per agenzia. Nessuna revisione gratuita, nessun video.',
  of_same_h:'Pacchetti per la stessa commessa',of_same_p:'I pacchetti valgono per lo stesso immobile e lo stesso stile. Per il Visual 3D le condizioni sono da definire.',
- of_note:'Prezzi di lancio provvisori, al netto di eventuale IVA. Una revisione circoscritta è inclusa negli ordini; gli errori nostri si correggono senza costi aggiuntivi. Staging e tour sono rappresentazioni illustrative di ambienti arredati virtualmente.',
- of_cta:'Richiedi un preventivo',
+ of_note:'Una revisione circoscritta è inclusa negli ordini; gli errori nostri si correggono senza costi aggiuntivi. Staging e tour sono rappresentazioni illustrative di ambienti arredati virtualmente.',
+ of_cta:'Richiedi il listino e un preventivo',
  how_eye:'Processo',how_h:'Come funziona.',
  how1_h:'Condividi il materiale',how1_p:'Inviaci fotografie, render o planimetrie in base al servizio richiesto.',
  how2_h:'Definiamo il risultato',how2_p:'Valutiamo il materiale e concordiamo il contenuto più adatto al tuo immobile.',
@@ -83,13 +84,13 @@ it:{
 en:{
  title:'Home Visual | Showcase your properties',
  desc:'Virtual staging, property videos, interactive tours and 3D axonometric views for real estate agencies, construction companies and developers.',
- nav_aria:'Sections',nav_services:'Services',nav_offer:'Offer',nav_how:'How it works',nav_contact:'Contact',
+ nav_aria:'Sections',nav_home:'Home',nav_contact:'Contact',
  hero_eye:'Visuals for Real Estate',
  hero_h1a:'Showcase your properties.',hero_h1b:'Create more selling opportunities.',
  hero_lead:'We help real estate agencies, construction companies and developers sell through images, videos and interactive experiences that make the potential of every property visible.',
  hero_for:'For real estate agencies, construction companies and developers.',
  hero_cta1:'See the offer',hero_cta2:'Free first render',
- hero_img:'The same living room, first empty and then furnished',before:'Before',after:'After',
+ hero_img:'Animation: an empty room being furnished',before:'Before',after:'After',hero_a:'Empty',hero_b:'Virtually furnished',
  svc_eye:'Services',svc_h2a:'Four ways',svc_h2b:'to show the potential.',
  svc_lead:'From an empty space to a place to live in: content ready for listings, social media and campaigns.',
  s1_h:'Turn an empty space into a place to live.',
@@ -114,7 +115,7 @@ en:{
  s5_n:'Illustrative example: geometry and measurements are indicative. A scaled representation requires a dimensioned floor plan or a model, plus a geometric check.',
  alt_axo:'Roofless axonometric view of an apartment with furnished living and dining rooms',
  of_eye:'Offer',of_h2a:'Choose the package',of_h2b:'that fits your project.',
- of_lead:'Four services, three sizes. The more properties you order for the same project, the less you pay for each.',
+ of_lead:'Four services, three sizes. The more properties you order for the same project, the less each one costs. The full price list comes as a PDF with your quote.',pk_one:'Single',pk_pack:'Package',pk_less:'Lower unit cost',pk_pdf:'Price in the PDF list',
  of_tabs:'Services',
  sv_home:'Visual Home',sv_motion:'Visual Motion',sv_tour:'Visual Tour',sv_tre_d:'Visual 3D',
  d_home:'Virtual staging of your photo, before/after and an interactive vertical slider.',
@@ -126,8 +127,8 @@ en:{
  each:'each',single:'Single',vs:'vs singles',best:'Best value',
  of_free_h:'Free first render',of_free_p:'One photo, once per agency. No free revisions, no video.',
  of_same_h:'Packages for the same project',of_same_p:'Packages apply to the same property and the same style. Conditions for Visual 3D are still to be defined.',
- of_note:'Provisional launch prices, excluding any VAT. One limited revision is included in orders; our own errors are corrected at no extra cost. Staging and tours are illustrative representations of virtually furnished rooms.',
- of_cta:'Request a quote',
+ of_note:'One limited revision is included in orders; our own errors are corrected at no extra cost. Staging and tours are illustrative representations of virtually furnished rooms.',
+ of_cta:'Request the price list and a quote',
  how_eye:'Process',how_h:'How it works.',
  how1_h:'Share your material',how1_p:'Send us photos, renders or floor plans, depending on the service you need.',
  how2_h:'We define the result',how2_p:'We review the material and agree on the content that best suits your property.',
@@ -203,13 +204,22 @@ function renderOffer(){
   pan.setAttribute('aria-labelledby','tab-'+s.id);
   var h='<div class="svc-d"><p>'+t('d_'+s.id)+'</p><span class="badge">'+t('st_'+s.st)+'</span></div><div class="pk3">';
   QTA.forEach(function(n,i){
-    var tot=pr[i],u=tot/n,sc=Math.round((1-tot/(base*n))*100),best=i===QTA.length-1;
-    h+='<div class="pk'+(best?' best':'')+'" role="group" aria-label="'+n+' '+(n===1?un[0]:un[1])+'">'
-      +'<div class="fl">'+(best?t('best'):'')+'</div>'
-      +'<div class="q">'+n+' '+(n===1?un[0]:un[1])+'</div>'
-      +'<div class="t">'+fmt0.format(tot)+'</div>'
-      +'<div class="u">'+fmt2.format(u)+' '+t('each')+'</div>'
-      +'<div class="s">'+(n>1?'−'+sc+'% '+t('vs'):t('single'))+'</div></div>';
+    var tot=pr[i],u=tot/n,sc=Math.round((1-tot/(base*n))*100),best=i===QTA.length-1,lab=n+' '+(n===1?un[0]:un[1]);
+    if(SHOW_PRICES){
+      h+='<div class="pk'+(best?' best':'')+'" role="group" aria-label="'+lab+'">'
+        +'<div class="fl">'+(best?t('best'):'')+'</div>'
+        +'<div class="q">'+lab+'</div>'
+        +'<div class="t">'+fmt0.format(tot)+'</div>'
+        +'<div class="u">'+fmt2.format(u)+' '+t('each')+'</div>'
+        +'<div class="s">'+(n>1?'\u2212'+sc+'% '+t('vs'):t('single'))+'</div></div>';
+    }else{
+      h+='<div class="pk'+(best?' best':'')+'" role="group" aria-label="'+lab+'">'
+        +'<div class="fl">'+(best?t('best'):'')+'</div>'
+        +'<div class="q">'+(n===1?t('pk_one'):t('pk_pack'))+'</div>'
+        +'<div class="t">'+n+'</div>'
+        +'<div class="u">'+(n===1?un[0]:un[1])+'</div>'
+        +'<div class="s">'+(n>1?t('pk_less'):t('pk_pdf'))+'</div></div>';
+    }
   });
   pan.innerHTML=h+'</div>';
 }
