@@ -57,25 +57,31 @@ h3{font-size:1.15rem;font-weight:600;letter-spacing:-.015em}
 .hero-t .for{font-size:.82rem;color:var(--ink-2);border-left:2px solid var(--terra);padding-left:.8rem}
 .hero-i{position:relative;overflow:hidden;min-height:340px;background:radial-gradient(120% 90% at 50% 20%,#233633 0%,#14201F 62%)}
 .hero-i .stage{position:absolute;inset:0;width:100%;height:100%}
-.hero-i .dr{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 11s ease-in-out infinite both}
-@keyframes draw{0%{stroke-dashoffset:1;opacity:1}16%,90%{stroke-dashoffset:0;opacity:1}97%,100%{stroke-dashoffset:0;opacity:0}}
-.hero-i .it{opacity:0;transform-box:fill-box;transform-origin:50% 100%;animation:11s ease infinite both}
-.hero-i .i1{animation-name:i1}.hero-i .i2{animation-name:i2}.hero-i .i3{animation-name:i3}.hero-i .i4{animation-name:i4}.hero-i .i5{animation-name:i5}.hero-i .i6{animation-name:i6}.hero-i .i7{animation-name:i7}
-@keyframes i1{0%,18%{opacity:0;transform:translateY(-22px) scale(.97)}23%{opacity:1;transform:none}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
-@keyframes i2{0%,26%{opacity:0;transform:translateY(-22px) scale(.97)}31%{opacity:1;transform:none}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
-@keyframes i3{0%,34%{opacity:0;transform:translateY(-22px) scale(.97)}39%{opacity:1;transform:none}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
-@keyframes i4{0%,42%{opacity:0;transform:translateY(-22px) scale(.97)}47%{opacity:1;transform:none}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
-@keyframes i5{0%,50%{opacity:0;transform:translateY(-22px) scale(.97)}55%{opacity:1;transform:none}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
-@keyframes i6{0%,58%{opacity:0;transform:translateY(-22px) scale(.97)}63%{opacity:1;transform:none}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
-@keyframes i7{0%,66%{opacity:0;transform:translateY(-22px) scale(.97)}71%{opacity:1;transform:none}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+.hero-i .fl0,.hero-i .wl0,.hero-i .wr0,.hero-i .it{transform-box:fill-box;animation:12s ease infinite both}
+.hero-i .fl0{transform-origin:50% 50%;animation-name:flr}
+.hero-i .wl0{transform-origin:50% 100%;animation-name:wll}
+.hero-i .wr0{transform-origin:50% 100%;animation-name:wrr}
+.hero-i .it{opacity:0}
+.hero-i .i1{animation-name:i1}.hero-i .i2{animation-name:i2}.hero-i .i3{animation-name:i3}.hero-i .i4{animation-name:i4}.hero-i .i5{animation-name:i5}.hero-i .i6{animation-name:i6}.hero-i .i7{animation-name:i7}.hero-i .i8{animation-name:i8}
+@keyframes flr{0%{opacity:0;transform:scale(.6)}6%{opacity:1;transform:scale(1)}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes wll{0%,5%{opacity:0;transform:scaleY(0)}13%{opacity:1;transform:scaleY(1)}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes wrr{0%,8%{opacity:0;transform:scaleY(0)}16%{opacity:1;transform:scaleY(1)}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes i1{0%,18%{opacity:0;transform:translateY(-230px)}22%{opacity:1;transform:translateY(0)}23%{transform:translateY(-14px)}25%{transform:translateY(0)}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes i2{0%,26%{opacity:0;transform:translateY(-230px)}30%{opacity:1;transform:translateY(0)}31%{transform:translateY(-14px)}33%{transform:translateY(0)}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes i3{0%,34%{opacity:0;transform:translateY(-230px)}38%{opacity:1;transform:translateY(0)}39%{transform:translateY(-14px)}41%{transform:translateY(0)}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes i4{0%,42%{opacity:0;transform:translateY(-230px)}46%{opacity:1;transform:translateY(0)}47%{transform:translateY(-14px)}49%{transform:translateY(0)}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes i5{0%,50%{opacity:0;transform:translateY(-230px)}54%{opacity:1;transform:translateY(0)}55%{transform:translateY(-14px)}57%{transform:translateY(0)}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes i6{0%,57%{opacity:0;transform:translateY(-230px)}61%{opacity:1;transform:translateY(0)}62%{transform:translateY(-14px)}64%{transform:translateY(0)}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes i7{0%,64%{opacity:0;transform:scale(.9)}68%{opacity:1;transform:none}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes i8{0%,68%{opacity:0;transform:scale(.9)}72%{opacity:1;transform:none}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
 .hero-i .halo{animation:halo 3s ease-in-out infinite alternate}
 @keyframes halo{from{opacity:.55}to{opacity:1}}
 .hero-i .tag{position:absolute;left:1.2rem;bottom:1.2rem;font-size:.68rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;padding:.35rem .7rem;background:rgba(242,239,234,.12);color:#F2EFEA;border:1px solid rgba(242,239,234,.35);opacity:0}
-.hero-i .tag.a{animation:tga 11s infinite both}
-.hero-i .tag.b{background:var(--terra);border-color:var(--terra);animation:tgb 11s infinite both}
+.hero-i .tag.a{animation:tga 12s infinite both}
+.hero-i .tag.b{background:var(--terra);border-color:var(--terra);animation:tgb 12s infinite both}
 @keyframes tga{0%,14%{opacity:1}20%,100%{opacity:0}}
-@keyframes tgb{0%,70%{opacity:0}76%,90%{opacity:1}96%,100%{opacity:0}}
-@media(prefers-reduced-motion:reduce){.hero-i .dr,.hero-i .it,.hero-i .halo{animation:none;stroke-dashoffset:0;opacity:1}.hero-i .it{transform:none}.hero-i .tag.a{display:none}.hero-i .tag.b{animation:none;opacity:1}}
+@keyframes tgb{0%,72%{opacity:0}78%,90%{opacity:1}96%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.hero-i .fl0,.hero-i .wl0,.hero-i .wr0,.hero-i .it,.hero-i .halo{animation:none;opacity:1;transform:none}.hero-i .tag.a{display:none}.hero-i .tag.b{animation:none;opacity:1}}
 @media(max-width:860px){.hero{grid-template-columns:1fr}.hero-i{min-height:300px;order:-1}}
 
 /* ---- sezioni ---- */
