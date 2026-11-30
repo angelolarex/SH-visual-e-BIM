@@ -4,8 +4,8 @@
   --panel:#EFEDEA;
   --ink:#0A0A0A;
   --ink-2:#55524E;
-  --plum:#6B1F45;
-  --terra:#B8654A;
+  --plum:#B4521F;
+  --terra:#C25A25;
   --night:#14201F;
   --line:rgba(10,10,10,.16);
   --f:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -55,16 +55,27 @@ h3{font-size:1.15rem;font-weight:600;letter-spacing:-.015em}
 .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:stretch;min-height:min(86vh,760px)}
 .hero-t{display:grid;align-content:center;gap:1.5rem;padding:clamp(2.2rem,5vw,4.5rem) clamp(1rem,4vw,3.5rem)}
 .hero-t .for{font-size:.82rem;color:var(--ink-2);border-left:2px solid var(--terra);padding-left:.8rem}
-.hero-i{position:relative;overflow:hidden;background:var(--terra);min-height:340px}
-.hero-i img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero-i .v{clip-path:inset(0 var(--cut,55%) 0 0);animation:sweep 7s ease-in-out infinite alternate}
-.hero-i .linea{position:absolute;top:0;bottom:0;left:calc(100% - var(--cut,55%));width:2px;background:#fff;animation:sweepline 7s ease-in-out infinite alternate}
-.hero-i .tag{position:absolute;bottom:1.2rem;font-size:.68rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;background:rgba(10,10,10,.65);color:#fff;padding:.35rem .7rem}
-.hero-i .tag.a{left:1.2rem}.hero-i .tag.b{right:1.2rem}
-@property --cut{syntax:"<percentage>";inherits:true;initial-value:55%}
-@keyframes sweep{from{--cut:80%}to{--cut:20%}}
-@keyframes sweepline{from{left:20%}to{left:80%}}
-@media(prefers-reduced-motion:reduce){.hero-i .v,.hero-i .linea{animation:none}}
+.hero-i{position:relative;overflow:hidden;min-height:340px;background:radial-gradient(120% 90% at 50% 20%,#233633 0%,#14201F 62%)}
+.hero-i .stage{position:absolute;inset:0;width:100%;height:100%}
+.hero-i .dr{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 11s ease-in-out infinite both}
+@keyframes draw{0%{stroke-dashoffset:1;opacity:1}16%,90%{stroke-dashoffset:0;opacity:1}97%,100%{stroke-dashoffset:0;opacity:0}}
+.hero-i .it{opacity:0;transform-box:fill-box;transform-origin:50% 100%;animation:11s ease infinite both}
+.hero-i .i1{animation-name:i1}.hero-i .i2{animation-name:i2}.hero-i .i3{animation-name:i3}.hero-i .i4{animation-name:i4}.hero-i .i5{animation-name:i5}.hero-i .i6{animation-name:i6}.hero-i .i7{animation-name:i7}
+@keyframes i1{0%,18%{opacity:0;transform:translateY(-22px) scale(.97)}23%{opacity:1;transform:none}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes i2{0%,26%{opacity:0;transform:translateY(-22px) scale(.97)}31%{opacity:1;transform:none}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes i3{0%,34%{opacity:0;transform:translateY(-22px) scale(.97)}39%{opacity:1;transform:none}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes i4{0%,42%{opacity:0;transform:translateY(-22px) scale(.97)}47%{opacity:1;transform:none}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes i5{0%,50%{opacity:0;transform:translateY(-22px) scale(.97)}55%{opacity:1;transform:none}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes i6{0%,58%{opacity:0;transform:translateY(-22px) scale(.97)}63%{opacity:1;transform:none}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+@keyframes i7{0%,66%{opacity:0;transform:translateY(-22px) scale(.97)}71%{opacity:1;transform:none}90%{opacity:1;transform:none}97%,100%{opacity:0;transform:none}}
+.hero-i .halo{animation:halo 3s ease-in-out infinite alternate}
+@keyframes halo{from{opacity:.55}to{opacity:1}}
+.hero-i .tag{position:absolute;left:1.2rem;bottom:1.2rem;font-size:.68rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;padding:.35rem .7rem;background:rgba(242,239,234,.12);color:#F2EFEA;border:1px solid rgba(242,239,234,.35);opacity:0}
+.hero-i .tag.a{animation:tga 11s infinite both}
+.hero-i .tag.b{background:var(--terra);border-color:var(--terra);animation:tgb 11s infinite both}
+@keyframes tga{0%,14%{opacity:1}20%,100%{opacity:0}}
+@keyframes tgb{0%,70%{opacity:0}76%,90%{opacity:1}96%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.hero-i .dr,.hero-i .it,.hero-i .halo{animation:none;stroke-dashoffset:0;opacity:1}.hero-i .it{transform:none}.hero-i .tag.a{display:none}.hero-i .tag.b{animation:none;opacity:1}}
 @media(max-width:860px){.hero{grid-template-columns:1fr}.hero-i{min-height:300px;order:-1}}
 
 /* ---- sezioni ---- */
