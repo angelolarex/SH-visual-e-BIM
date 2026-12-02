@@ -60,7 +60,7 @@ h3{font-size:1.15rem;font-weight:600;letter-spacing:-.015em}
 .hero-i .o{stroke:rgba(60,40,24,.22);stroke-width:1;stroke-linejoin:round}
 .hero-i .cam{animation:cam 7s ease-in-out infinite alternate}
 @keyframes cam{from{transform:translateY(0)}to{transform:translateY(-7px)}}
-.hero-i .fl0,.hero-i .wl0,.hero-i .wr0,.hero-i .it,.hero-i .sd,.hero-i .pf,.hero-i .halo,.hero-i .sp{transform-box:fill-box;animation-duration:14s;animation-timing-function:ease;animation-iteration-count:infinite;animation-fill-mode:both}
+.hero-i .fl0,.hero-i .wl0,.hero-i .wr0,.hero-i .it,.hero-i .sd,.hero-i .pf,.hero-i .halo,.hero-i .sp{transform-box:fill-box;animation-duration:10s;animation-timing-function:ease;animation-iteration-count:infinite;animation-fill-mode:both}
 .hero-i .fl0{transform-origin:50% 50%;animation-name:flr}.hero-i .wl0{transform-origin:50% 100%;animation-name:wll}.hero-i .wr0{transform-origin:50% 100%;animation-name:wrr}
 .hero-i .it,.hero-i .sd,.hero-i .pf,.hero-i .halo,.hero-i .sp{opacity:0}
 .hero-i .sd,.hero-i .pf{transform-origin:50% 50%}.hero-i .halo{animation-name:halo;animation-timing-function:linear}.hero-i .sp{animation-name:sp;transform-origin:50% 50%}
@@ -118,8 +118,8 @@ h3{font-size:1.15rem;font-weight:600;letter-spacing:-.015em}
 @keyframes halo{0%,58%{opacity:0}60%{opacity:1}62%{opacity:.3}64%{opacity:1}68%{opacity:.85}74%{opacity:1}90%{opacity:1}97%,100%{opacity:0}}
 @keyframes sp{0%,62%{opacity:0;transform:scale(0) rotate(0)}66%{opacity:1;transform:scale(1) rotate(45deg)}72%{opacity:0;transform:scale(.2) rotate(90deg)}76%{opacity:1;transform:scale(1.1) rotate(135deg)}82%,100%{opacity:0;transform:scale(0) rotate(180deg)}}
 .hero-i .tag{position:absolute;left:1.2rem;bottom:1.2rem;font-size:.68rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;padding:.35rem .7rem;background:rgba(242,239,234,.12);color:#F2EFEA;border:1px solid rgba(242,239,234,.35);opacity:0}
-.hero-i .tag.a{animation:tga 14s infinite both}
-.hero-i .tag.b{background:var(--terra);border-color:var(--terra);animation:tgb 14s infinite both}
+.hero-i .tag.a{animation:tga 10s infinite both}
+.hero-i .tag.b{background:var(--terra);border-color:var(--terra);animation:tgb 10s infinite both}
 @keyframes tga{0%,14%{opacity:1}20%,100%{opacity:0}}
 @keyframes tgb{0%,82%{opacity:0}87%,92%{opacity:1}97%,100%{opacity:0}}
 @keyframes rm_rug{0%,17%{opacity:0}20%{opacity:1}90%{opacity:1}97%,100%{opacity:0}}
