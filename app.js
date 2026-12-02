@@ -69,15 +69,16 @@ it:{
  how3_h:'Ricevi i contenuti',how3_p:'Immagini e video pronti per la tua comunicazione, con personalizzazione concordata.',
  ct_eye:'Contatti',ct_h:'Valorizza il tuo prossimo immobile.',
  ct_p:'Richiedi un preventivo oppure scopri il risultato su una tua fotografia con il primo render gratuito.',
- ct_demo:'Modulo dimostrativo: in questa versione nessun dato viene salvato o inviato.',
+ ct_demo:'Compila il modulo: riceverai subito via email la presentazione con servizi e prezzi.',
  f_name:'Nome e cognome',f_company:'Azienda o studio',f_email:'Email professionale',f_phone:'Telefono',f_opt:'(facoltativo)',
  f_sector:'Settore',f_interest:'Interesse',
  sectors:['Scegli','Agenzia immobiliare','Impresa di costruzione','Sviluppatore immobiliare','Studio di architettura o ingegneria','Altro'],
  interests:['Nessuna preferenza','Preventivo','Primo render gratuito'],
  f_privacy:'Ho letto l\'informativa sulla privacy (testo da redigere prima della pubblicazione).',
  f_send:'Richiedi il preventivo',
- f_err:'Controlla i campi evidenziati: servono nome, azienda, email valida, settore e il consenso all\'informativa.',
- f_ok:'Modulo dimostrativo: la richiesta non è stata inviata e nessun dato è stato salvato. L\'invio sarà attivato quando saranno definiti indirizzo e procedura.',
+ f_err:'Controlla i campi evidenziati: servono nome, azienda, email valida e il consenso all\'informativa.',
+ f_ok:'Grazie! Ti abbiamo inviato la presentazione via email: controlla anche la cartella spam.',
+f_fail:'Invio non riuscito. Riprova tra poco.',
  foot_note:'Le immagini di staging sono rappresentazioni illustrative di ambienti arredati virtualmente.',
  play:'Riproduci il video',pause:'Metti in pausa il video'
 },
@@ -135,15 +136,16 @@ en:{
  how3_h:'Receive your content',how3_p:'Images and videos ready for your communication, with agreed customization.',
  ct_eye:'Contact',ct_h:'Showcase your next property.',
  ct_p:'Request a quote, or see the result on one of your own photos with the free first render.',
- ct_demo:'Demo form: in this version no data is saved or sent.',
+ ct_demo:'Fill in the form: you will receive our presentation with services and prices by email.',
  f_name:'Full name',f_company:'Company or firm',f_email:'Business email',f_phone:'Phone',f_opt:'(optional)',
  f_sector:'Sector',f_interest:'Interest',
  sectors:['Choose','Real estate agency','Construction company','Property developer','Architecture or engineering firm','Other'],
  interests:['No preference','Quote','Free first render'],
  f_privacy:'I have read the privacy notice (text to be drafted before publication).',
  f_send:'Request a quote',
- f_err:'Please check the highlighted fields: name, company, a valid email, sector and consent to the privacy notice are required.',
- f_ok:'Demo form: your request has not been sent and no data was saved. Sending will be enabled once the address and procedure are defined.',
+ f_err:'Please check the highlighted fields: name, company, a valid email and consent to the privacy notice are required.',
+ f_ok:'Thank you! We have emailed you our presentation: please check your spam folder too.',
+f_fail:'Sending failed. Please try again shortly.',
  foot_note:'Staging images are illustrative representations of virtually furnished rooms.',
  play:'Play video',pause:'Pause video'
 }};
@@ -316,6 +318,7 @@ if(box){
 var f=document.getElementById('modulo');
 if(f){
   var st=document.getElementById('stato'),sel=document.getElementById('f-int');
+var hp=document.createElement('input');hp.type='text';hp.name='sito_web';hp.tabIndex=-1;hp.autocomplete='off';hp.setAttribute('aria-hidden','true');hp.style.cssText='position:absolute;left:-9999px;width:1px;height:1px;opacity:0';f.appendChild(hp);
   [].forEach.call(document.querySelectorAll('a[data-interesse]'),function(a){
     a.addEventListener('click',function(){sel.selectedIndex=2;});
   });
@@ -331,7 +334,20 @@ if(f){
       if(ko)bad.push(el);
     });
     if(bad.length){st.className='stato err';st.textContent=t('f_err');bad[0].focus();return;}
-    st.className='stato demo';st.textContent=t('f_ok');
+    var btn=f.querySelector('button[type=submit]');
+if(btn&&btn.disabled)return;
+if(btn)btn.disabled=true;
+var fd=new URLSearchParams();
+[].forEach.call(f.elements,function(el){
+if(!el.name)return;
+if(el.type==='checkbox'){fd.append(el.name,el.checked?'on':'');}else{fd.append(el.name,el.value);}
+});
+fd.append('lang',lang);fd.append('pagina',location.href);
+fetch('https://script.google.com/macros/s/AKfycbyjo2irTQYU3GnHCZhw1qv4KQeccfx7jmONrfFO1eKmi8vCd5kwS4ewgwjIOVwjwJi62w/exec',{method:'POST',mode:'no-cors',body:fd}).then(function(){
+st.className='stato demo';st.textContent=t('f_ok');f.reset();if(btn)btn.disabled=false;
+}).catch(function(){
+st.className='stato err';st.textContent=t('f_fail');if(btn)btn.disabled=false;
+});
   });
 }
 
