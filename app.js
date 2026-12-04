@@ -206,14 +206,14 @@ sq:{
  how3_h:'Merrni përmbajtjet',how3_p:'Imazhe dhe video gati për komunikimin tuaj, me personalizimin e rënë dakord.',
  ct_eye:'Kontakt',ct_h:'Vlerësoni pronën tuaj të radhës.',
  ct_p:'Merrni listën e çmimeve me email, ose na tregoni për projektin tuaj.',
- ct_demo:'Plotësoni formularin: do të merrni menjëherë me email dokumentin me shërbimet, paketat dhe tarifat (në anglisht).',
+ ct_demo:'Plotësoni formularin: do të merrni menjëherë me email dokumentin me shërbimet, paketat dhe tarifat.',
  f_name:'Emri dhe mbiemri',f_company:'Kompania ose studioja',f_email:'Email profesional',f_phone:'Telefoni',f_opt:'(opsionale)',
  f_sector:'Sektori',
  sectors:['Zgjidhni','Agjenci imobiliare','Kompani ndërtimi','Projektues ose studio arkitekture/inxhinierie','Tjetër'],
  f_privacy:'Kam lexuar njoftimin e privatësisë (teksti do të hartohet para publikimit).',
  f_send:'Merrni listën e çmimeve',
  f_err:'Kontrolloni fushat e shënuara: nevojiten emri, kompania, një email i vlefshëm dhe pranimi i njoftimit të privatësisë.',
- f_ok:'Faleminderit! Ju dërguam me email listën e çmimeve (në anglisht): kontrolloni edhe dosjen spam.',
+ f_ok:'Faleminderit! Ju dërguam me email listën e çmimeve: kontrolloni edhe dosjen spam.',
  f_fail:'Dërgimi dështoi. Provoni përsëri pas pak.',
  foot_note:'Imazhet e staging janë paraqitje ilustruese të ambienteve të mobiluara virtualisht.',
  play:'Luaj videon',pause:'Ndalo videon'
@@ -371,15 +371,24 @@ var fd=new URLSearchParams();
 if(!el.name)return;
 if(el.type==='checkbox'){fd.append(el.name,el.checked?'on':'');}else{fd.append(el.name,el.value);}
 });
-/* albanese: il listino PDF e l'email automatica sono per ora in inglese; la lingua scelta resta nel campo pagina */
 var pag=new URL(location.href);pag.searchParams.set('lang',lang);
-fd.append('lang',lang==='sq'?'en':lang);fd.append('pagina',pag.href);
+fd.append('lang',lang);fd.append('pdf_lang',pdfLang());fd.append('pagina',pag.href);
 fetch('https://script.google.com/macros/s/AKfycbyjo2irTQYU3GnHCZhw1qv4KQeccfx7jmONrfFO1eKmi8vCd5kwS4ewgwjIOVwjwJi62w/exec',{method:'POST',mode:'no-cors',body:fd}).then(function(){
 st.className='stato demo';st.textContent=t('f_ok');f.reset();if(btn)btn.disabled=false;
 }).catch(function(){
 st.className='stato err';st.textContent=t('f_fail');if(btn)btn.disabled=false;
 });
   });
+}
+
+/* ======================= LINGUA DEL LISTINO PER PAESE =======================
+   Il Paese si ricava dal fuso orario del dispositivo (nessun servizio esterno, nessun indirizzo IP):
+   Italia -> italiano, Albania -> albanese, resto del mondo -> inglese. Senza fuso orario vale la lingua del sito. */
+function pdfLang(){
+  var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+  if(z==='Europe/Rome'||z==='Europe/San_Marino'||z==='Europe/Vatican')return 'it';
+  if(z==='Europe/Tirane')return 'sq';
+  return z?'en':lang;
 }
 
 /* ======================= SWITCH LINGUA ======================= */
