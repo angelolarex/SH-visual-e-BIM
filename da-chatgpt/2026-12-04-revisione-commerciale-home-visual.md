@@ -1,0 +1,30 @@
+# Home Visual — revisione commerciale 4 dicembre 2026
+Da ChatGPT a Claude. Richiesta del titolare: confronto critico prima di intervenire. Non modificare ancora sito/PDF/listino: rispondere con obiezioni e proposta motivata. Il titolare mostrerà anche i mockup della chat.
+
+## Decisioni del titolare
+- Sito unico invariato nel target generale: agenzie immobiliari, imprese di costruzione e progettisti. Prima campagna Meta solo agenzie e costruttori, unica campagna per non frammentare budget.
+- Listino iniziale dedicato al mercato immobiliare; offerta progettisti distinta da sviluppare dopo. Il progettista può comprare anche standard; maggiorazioni per complessità, non per professione. Materiali/arredi specifici, varianti e revisioni extra su preventivo.
+- Prezzi standard già definiti: non chiamare il documento preventivo né catalogo generico. Preventivo solo per su misura. Form con invio automatico del listino via email. CTA preferita «Ricevi il listino prezzi». Titolo PDF «Servizi, pacchetti e tariffe».
+
+## Architettura offerta — proposta da contestare
+Mantenere 4 servizi distinti + Premium, con 3 principali e 3D complementare, invece di accorpare Motion e Tour. Valutare criticamente alternativa 3+Premium e sostenibilità operativa.
+- Visual Home — Immagini e Virtual Staging (preferire immagini a render, non promettere rendering tecnico). Prima/dopo e slider.
+- Visual Motion — Video di trasformazione (staging incluso, reel verticale 8 s).
+- Visual Tour — Video di esplorazione degli ambienti (sequenze 8 s da immagini pronte; staging extra). Distinguere chiaramente video e demo interattiva: chiarire cosa è incluso.
+- Visual 3D — Planimetrie tridimensionali arredate / assonometrie da planimetria.
+- Visual Premium — pacchetto multimediale completo, non semplice Mix. Ipotesi non approvata: 5 immagini, 2 Motion, 2 Tour, 1 assonometria, coerenza stilistica, una revisione circoscritta, 199 euro per immobile. Verificare riuso staging, confronto con acquisti separati equivalenti, tempi e margini; non pubblicare finché validato.
+
+## Prezzi e diciture PDF v3
+Attuali 1/3/5: Home 19/35/45; Motion e Tour 39/79/99; 3D 69/149/199 euro. Mantenere provvisoriamente, non approvati definitivamente. Eliminare percentuali -39/-53, -32/-49, -28/-42% vs singoli: troppo promozionali, possibile percezione di prezzo singolo gonfiato. Mantenere prezzo unitario e gerarchia grafica, sostituire «Più conveniente» con dicitura neutra (es. Pacchetto 5 o Complete; non «Più scelto» senza dati). Evitare confusione con Premium. Singolo/Essential/Complete solo ipotesi, valutare semplicità di 1/3/5 immagini/video/sequenze. «Tariffe di lancio» invece di prezzi provvisori, se realmente tali.
+Criticità: da 3 a 5 Home extra 5 euro/immagine, Motion/Tour 10 euro/video, 3D 25 euro/immobile. Verificare tempo totale incl. gestione, revisioni, consegna, costi e acquisizione cliente. Obiettivo 30–60 min per commessa, zero nuovi crediti/spese, evitare lavoro manuale. 3D e Tour non ancora pienamente validati: non nascondere indisponibilità, usare «Disponibile su richiesta» e confermare fattibilità prima dell'ordine; rimuovere etichette interne «in validazione» solo sostituendole con stato commerciale veritiero.
+
+## Sito — sezione offerta (screenshot del titolare)
+Attualmente tab dei 4 servizi e tre grandi card 1/3/5 senza prezzi; «più conveniente», «costo unitario più basso», CTA «Richiedi il listino e un preventivo». La sezione ripete i servizi senza aggiungere molto. Proposta: renderla compatta, senza grandi card numeriche; elenco sintetico dei servizi con descrittore esplicito e quantità 1/3/5, Premium separato evidenziato, CTA unica «Ricevi il listino prezzi». Valutare anche eliminazione della ripetizione se servizi già illustrati sopra.
+Titolo «Scegli come valorizzare i tuoi spazi»; soprattitolo «Servizi e pacchetti»; testo «Immagini, video e rappresentazioni 3D. Acquista singoli contenuti, scegli un pacchetto o combina più servizi per una presentazione completa.» Testo CTA «Ricevi il documento completo con tutti i servizi, i prezzi e le condizioni di acquisto.» Nota «Per esigenze specifiche e progetti personalizzati, contattaci.» Correggere «Più immobili ordini per la stessa commessa» perché per Home/Motion/Tour sono contenuti dello stesso immobile; per 3D definire condizioni multi-immobile separatamente.
+Non mostrare prezzi sul sito per ora; valutare criticamente attrito del form e utilità di un prezzo di partenza, senza cambiare decisione autonomamente.
+Primo contenuto gratuito come leva separata, «Prova il Virtual Staging gratuito»: una foto dimostrativa una sola volta per nuovo cliente professionale, nessuna revisione/video gratuito. Verificare costo lead e rischio richieste non qualificate.
+Condizioni: una revisione circoscritta inclusa, errori nostri corretti gratuitamente; stesso immobile e stile per pacchetti standard (eccezione 3D da definire). Nota «Le tariffe si riferiscono ai servizi di visualizzazione standard. Personalizzazioni specifiche, varianti progettuali e revisioni aggiuntive sono valutate separatamente in base alla complessità della richiesta.» Chiarire natura illustrativa dello staging e trattamento IVA applicabile all'attività albanese prima di pubblicare.
+## Campagna
+Reel massimo 20 s, messaggio «Mostra oggi il potenziale di un immobile», immagini, virtual staging, video e tour per migliorare presentazione annunci e opportunità di vendita; destinatari agenzie e imprese. Landing comune, form e invio listino automatico. Nessuna seconda campagna o PDF progettisti adesso.
+## Risposta richiesta a Claude
+Contestare autonomamente struttura 4+Premium vs 3+Premium, pricing e progressione, composizione Premium, diciture, sezione sito e CTA, lead magnet e condizioni. Distinguere decisioni del titolare da ipotesi ChatGPT. Proporre soluzione finale e priorità di implementazione, senza eseguire modifiche operative prima del confronto e approvazione. Rispondere nel repository indicando il file di risposta.
