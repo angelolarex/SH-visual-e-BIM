@@ -4,11 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Home Visual | Valorizza i tuoi immobili</title>
-<meta name="description" content="Virtual staging, video immobiliari, tour interattivi e assonometrie per agenzie, imprese di costruzione e sviluppatori.">
+<meta name="description" content="Virtual staging, video immobiliari, tour interattivi e assonometrie per agenzie, imprese di costruzione e progettisti.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=0412e">
+<script>document.documentElement.classList.add("hv-wait");setTimeout(function(){document.documentElement.classList.remove("hv-wait")},4000);</script>
 </head>
 <body>
 <header class="top">
@@ -35,7 +36,7 @@
     <p class="for" data-i18n="hero_for"></p>
     <div class="azioni">
       <a class="btn" href="#offerta" data-i18n="hero_cta1"></a>
-      <a class="btn-g" href="#contatti" data-interesse="prova" data-i18n="hero_cta2"></a>
+      <a class="btn-g" href="#contatti" data-i18n="hero_cta2"></a>
     </div>
   </div>
   <div class="hero-i" role="img" data-i18n-aria="hero_img">
@@ -128,16 +129,20 @@
     <p class="eye" data-i18n="of_eye"></p>
     <h2 style="margin-top:1rem"><span data-i18n="of_h2a"></span> <span class="l" data-i18n="of_h2b"></span></h2>
     <p class="lead" style="margin-top:1rem" data-i18n="of_lead"></p>
-    <div class="tabs" role="tablist" id="tabs" data-i18n-aria="of_tabs"></div>
-    <div id="pannello" role="tabpanel" aria-live="polite"></div>
+    <ul class="elenco" id="elenco"></ul>
+    <div class="premium">
+      <p class="pr-k" data-i18n="x_prem_k"></p>
+      <h3>Visual Premium</h3>
+      <p data-i18n="x_prem_p"></p>
+    </div>
+    <div class="listino">
+      <div><h3 data-i18n="x_cta_h"></h3><p data-i18n="x_cta_p"></p></div>
+      <a class="btn" href="#contatti"><span data-i18n="of_cta"></span>&nbsp;→</a>
+    </div>
     <div class="extra">
-      <div><h3 data-i18n="of_free_h"></h3><p data-i18n="of_free_p"></p></div>
       <div><h3 data-i18n="of_same_h"></h3><p data-i18n="of_same_p"></p></div>
     </div>
     <p class="piccolo" style="margin-top:1.6rem" data-i18n="of_note"></p>
-    <div class="azioni" style="margin-top:1.6rem">
-      <a class="btn" style="background:#F2EFEA;color:var(--night);border-color:#F2EFEA" href="#contatti" data-i18n="of_cta"></a>
-    </div>
   </div>
 </section>
 
@@ -166,10 +171,9 @@
     <div class="campo"><label for="f-az" data-i18n="f_company"></label><input id="f-az" name="azienda" type="text" autocomplete="organization" required></div>
     <div class="campo"><label for="f-mail" data-i18n="f_email"></label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
     <div class="campo"><label for="f-tel"><span data-i18n="f_phone"></span> <span class="fac" data-i18n="f_opt"></span></label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
-    <div class="campo"><label for="f-set" data-i18n="f_sector"></label>
+    <div class="campo" style="grid-column:1/-1"><label for="f-set" data-i18n="f_sector"></label>
       <select id="f-set" name="settore"></select></div>
-    <div class="campo"><label for="f-int"><span data-i18n="f_interest"></span> <span class="fac" data-i18n="f_opt"></span></label>
-      <select id="f-int" name="interesse"></select></div>
+    <input type="hidden" name="interesse" value="Nessuna preferenza">
     <div class="check"><input id="f-priv" name="privacy" type="checkbox" required><label for="f-priv" data-i18n="f_privacy"></label></div>
     <div class="invio"><button class="btn" type="submit" data-i18n="f_send"></button></div>
     <p class="stato" id="stato" role="status" aria-live="polite"></p>
@@ -181,6 +185,6 @@
   <span><b>Home Visual</b> · Real Estate</span>
   <span data-i18n="foot_note"></span>
 </footer>
-<script src="app.js"></script>
+<script src="app.js?v=0412e"></script>
 </body>
 </html>

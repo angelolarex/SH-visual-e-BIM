@@ -16,14 +16,16 @@ var SERV=[
 /* ======================= TESTI ======================= */
 var T={
 it:{
+ x_home:'Immagini e Virtual Staging',x_motion:'Video di trasformazione',x_tour:'Video di esplorazione degli ambienti',x_tre_d:'Planimetrie tridimensionali arredate',
+ x_qta:'Pacchetti da 1, 3 o 5',x_prem_k:'Soluzione completa',x_prem_p:'Immagini, video, tour e 3D in un unico pacchetto coordinato.',x_cta_h:'Tariffe chiare. Pacchetti flessibili.',x_cta_p:'Ricevi il documento completo con tutti i servizi, i prezzi e le condizioni di acquisto.',
  title:'Home Visual | Valorizza i tuoi immobili',
- desc:'Virtual staging, video immobiliari, tour interattivi e assonometrie per agenzie, imprese di costruzione e sviluppatori.',
+ desc:'Virtual staging, video immobiliari, tour interattivi e assonometrie per agenzie, imprese di costruzione e progettisti.',
  nav_aria:'Sezioni',nav_home:'Home',nav_contact:'Contatti',
  hero_eye:'Visual per il Real Estate',
  hero_h1a:'Valorizza i tuoi immobili.',hero_h1b:'Aumenta le tue opportunità di vendita.',
- hero_lead:'Aiutiamo agenzie immobiliari, imprese di costruzione e sviluppatori a vendere attraverso immagini, video ed esperienze interattive che trasformano il potenziale di ogni immobile in qualcosa di visibile.',
- hero_for:'Per agenzie immobiliari, imprese di costruzione e sviluppatori.',
- hero_cta1:'Scopri l\'offerta',hero_cta2:'Primo render gratuito',
+ hero_lead:'Aiutiamo agenzie immobiliari, imprese di costruzione e progettisti a vendere attraverso immagini, video ed esperienze interattive che trasformano il potenziale di ogni immobile in qualcosa di visibile.',
+ hero_for:'Per agenzie immobiliari, imprese di costruzione e progettisti.',
+ hero_cta1:'Scopri l\'offerta',hero_cta2:'Ricevi il listino prezzi',
  hero_img:'Animazione: una stanza vuota che si arreda',before:'Prima',after:'Dopo',hero_a:'Vuoto',hero_b:'Arredato virtualmente',
  svc_eye:'Servizi',svc_h2a:'Quattro modi',svc_h2b:'per far vedere il potenziale.',
  svc_lead:'Dallo spazio vuoto all\'ambiente da vivere: contenuti pronti per annunci, social e campagne.',
@@ -48,8 +50,8 @@ it:{
  s5_p:'Rendi immediatamente comprensibile la distribuzione degli ambienti. Una rappresentazione tridimensionale pensata per valorizzare anche gli immobili ancora in fase di progettazione o costruzione.',
  s5_n:'Esempio illustrativo: geometrie e misure sono indicative. Per una rappresentazione in scala occorrono una planimetria quotata o un modello e una verifica geometrica.',
  alt_axo:'Assonometria senza tetto di un appartamento con soggiorno e sala da pranzo arredati',
- of_eye:'Offerta',of_h2a:'Scegli il pacchetto',of_h2b:'più adatto alla tua commessa.',
- of_lead:'Quattro servizi, tre formati. Più immobili ordini per la stessa commessa, meno costa ciascuno. Il listino completo ti arriva in PDF con il preventivo.',pk_one:'Singolo',pk_pack:'Pacchetto',pk_less:'Costo unitario più basso',pk_pdf:'Prezzo nel listino PDF',
+ of_eye:'Servizi e pacchetti',of_h2a:'Scegli come valorizzare',of_h2b:'i tuoi spazi.',
+ of_lead:'Immagini, video e rappresentazioni 3D. Acquista singoli contenuti, scegli un pacchetto o combina più servizi per una presentazione completa.',pk_one:'Singolo',pk_pack:'Pacchetto',pk_less:'Costo unitario più basso',pk_pdf:'Prezzo nel listino PDF',
  of_tabs:'Servizi',
  sv_home:'Visual Home',sv_motion:'Visual Motion',sv_tour:'Visual Tour',sv_tre_d:'Visual 3D',
  d_home:'Staging virtuale della foto, prima/dopo e slider verticale interattivo.',
@@ -59,38 +61,39 @@ it:{
  u_home:['render','render'],u_motion:['video','video'],u_tour:['sequenza','sequenze'],u_tre_d:['immobile','immobili'],
  st_val:'In lancio · da validare',st_inv:'In validazione',
  each:'cad.',single:'Singolo',vs:'vs singoli',best:'Più conveniente',
- of_free_h:'Primo render gratuito',of_free_p:'Una foto, una sola volta per agenzia. Nessuna revisione gratuita, nessun video.',
- of_same_h:'Pacchetti per la stessa commessa',of_same_p:'I pacchetti valgono per lo stesso immobile e lo stesso stile. Per il Visual 3D le condizioni sono da definire.',
- of_note:'Una revisione circoscritta è inclusa negli ordini; gli errori nostri si correggono senza costi aggiuntivi. Staging e tour sono rappresentazioni illustrative di ambienti arredati virtualmente.',
- of_cta:'Richiedi il listino e un preventivo',
+ of_same_h:'Condizioni chiare',of_same_p:'Una revisione circoscritta è inclusa negli ordini; i nostri errori si correggono senza costi. Visual Home, Motion e Tour: pacchetti per lo stesso immobile e lo stesso stile.',
+ of_note:'Per esigenze specifiche e progetti personalizzati, contattaci. Staging e tour sono rappresentazioni illustrative di ambienti arredati virtualmente.',
+ of_cta:'Ricevi il listino prezzi',
  how_eye:'Processo',how_h:'Come funziona.',
  how1_h:'Condividi il materiale',how1_p:'Inviaci fotografie, render o planimetrie in base al servizio richiesto.',
  how2_h:'Definiamo il risultato',how2_p:'Valutiamo il materiale e concordiamo il contenuto più adatto al tuo immobile.',
  how3_h:'Ricevi i contenuti',how3_p:'Immagini e video pronti per la tua comunicazione, con personalizzazione concordata.',
  ct_eye:'Contatti',ct_h:'Valorizza il tuo prossimo immobile.',
- ct_p:'Richiedi un preventivo oppure scopri il risultato su una tua fotografia con il primo render gratuito.',
- ct_demo:'Compila il modulo: riceverai subito via email la presentazione con servizi e prezzi.',
+ ct_p:'Ricevi il listino prezzi via email, oppure raccontaci il tuo progetto.',
+ ct_demo:'Compila il modulo: riceverai subito via email il documento con servizi, pacchetti e tariffe.',
  f_name:'Nome e cognome',f_company:'Azienda o studio',f_email:'Email professionale',f_phone:'Telefono',f_opt:'(facoltativo)',
- f_sector:'Settore',f_interest:'Interesse',
- sectors:['Scegli','Agenzia immobiliare','Impresa di costruzione','Sviluppatore immobiliare','Studio di architettura o ingegneria','Altro'],
- interests:['Nessuna preferenza','Preventivo','Primo render gratuito'],
+ f_sector:'Settore',
+ sectors:['Scegli','Agenzia immobiliare','Impresa di costruzione','Progettista o studio di architettura/ingegneria','Altro'],
+ 
  f_privacy:'Ho letto l\'informativa sulla privacy (testo da redigere prima della pubblicazione).',
- f_send:'Richiedi il preventivo',
+ f_send:'Ricevi il listino prezzi',
  f_err:'Controlla i campi evidenziati: servono nome, azienda, email valida e il consenso all\'informativa.',
- f_ok:'Grazie! Ti abbiamo inviato la presentazione via email: controlla anche la cartella spam.',
+ f_ok:'Grazie! Ti abbiamo inviato il listino via email: controlla anche la cartella spam.',
 f_fail:'Invio non riuscito. Riprova tra poco.',
  foot_note:'Le immagini di staging sono rappresentazioni illustrative di ambienti arredati virtualmente.',
  play:'Riproduci il video',pause:'Metti in pausa il video'
 },
 en:{
+ x_home:'Images and Virtual Staging',x_motion:'Transformation videos',x_tour:'Room exploration videos',x_tre_d:'Furnished 3D floor plans',
+ x_qta:'Packs of 1, 3 or 5',x_prem_k:'Complete solution',x_prem_p:'Images, videos, tour and 3D in one coordinated package.',x_cta_h:'Clear rates. Flexible packages.',x_cta_p:'Get the full document with all services, prices and terms of purchase.',
  title:'Home Visual | Showcase your properties',
- desc:'Virtual staging, property videos, interactive tours and 3D axonometric views for real estate agencies, construction companies and developers.',
+ desc:'Virtual staging, property videos, interactive tours and 3D axonometric views for real estate agencies, construction companies and designers.',
  nav_aria:'Sections',nav_home:'Home',nav_contact:'Contact',
  hero_eye:'Visuals for Real Estate',
  hero_h1a:'Showcase your properties.',hero_h1b:'Create more selling opportunities.',
- hero_lead:'We help real estate agencies, construction companies and developers sell through images, videos and interactive experiences that make the potential of every property visible.',
- hero_for:'For real estate agencies, construction companies and developers.',
- hero_cta1:'See the offer',hero_cta2:'Free first render',
+ hero_lead:'We help real estate agencies, construction companies and designers sell through images, videos and interactive experiences that make the potential of every property visible.',
+ hero_for:'For real estate agencies, construction companies and designers.',
+ hero_cta1:'See the offer',hero_cta2:'Get the price list',
  hero_img:'Animation: an empty room being furnished',before:'Before',after:'After',hero_a:'Empty',hero_b:'Virtually furnished',
  svc_eye:'Services',svc_h2a:'Four ways',svc_h2b:'to show the potential.',
  svc_lead:'From an empty space to a place to live in: content ready for listings, social media and campaigns.',
@@ -115,8 +118,8 @@ en:{
  s5_p:'Make the layout of the rooms instantly clear. A three-dimensional representation that also showcases properties still in the design or construction phase.',
  s5_n:'Illustrative example: geometry and measurements are indicative. A scaled representation requires a dimensioned floor plan or a model, plus a geometric check.',
  alt_axo:'Roofless axonometric view of an apartment with furnished living and dining rooms',
- of_eye:'Offer',of_h2a:'Choose the package',of_h2b:'that fits your project.',
- of_lead:'Four services, three sizes. The more properties you order for the same project, the less each one costs. The full price list comes as a PDF with your quote.',pk_one:'Single',pk_pack:'Package',pk_less:'Lower unit cost',pk_pdf:'Price in the PDF list',
+ of_eye:'Services and packages',of_h2a:'Choose how to showcase',of_h2b:'your spaces.',
+ of_lead:'Images, videos and 3D representations. Buy single items, choose a package or combine several services for a complete presentation.',pk_one:'Single',pk_pack:'Package',pk_less:'Lower unit cost',pk_pdf:'Price in the PDF list',
  of_tabs:'Services',
  sv_home:'Visual Home',sv_motion:'Visual Motion',sv_tour:'Visual Tour',sv_tre_d:'Visual 3D',
  d_home:'Virtual staging of your photo, before/after and an interactive vertical slider.',
@@ -126,25 +129,24 @@ en:{
  u_home:['render','renders'],u_motion:['video','videos'],u_tour:['sequence','sequences'],u_tre_d:['property','properties'],
  st_val:'Launching · to be validated',st_inv:'In validation',
  each:'each',single:'Single',vs:'vs singles',best:'Best value',
- of_free_h:'Free first render',of_free_p:'One photo, once per agency. No free revisions, no video.',
- of_same_h:'Packages for the same project',of_same_p:'Packages apply to the same property and the same style. Conditions for Visual 3D are still to be defined.',
- of_note:'One limited revision is included in orders; our own errors are corrected at no extra cost. Staging and tours are illustrative representations of virtually furnished rooms.',
- of_cta:'Request the price list and a quote',
+ of_same_h:'Clear terms',of_same_p:'One limited revision is included in orders; our own errors are corrected at no cost. Visual Home, Motion and Tour: packages apply to the same property and the same style.',
+ of_note:'For specific needs and custom projects, contact us. Staging and tours are illustrative representations of virtually furnished rooms.',
+ of_cta:'Get the price list',
  how_eye:'Process',how_h:'How it works.',
  how1_h:'Share your material',how1_p:'Send us photos, renders or floor plans, depending on the service you need.',
  how2_h:'We define the result',how2_p:'We review the material and agree on the content that best suits your property.',
  how3_h:'Receive your content',how3_p:'Images and videos ready for your communication, with agreed customization.',
  ct_eye:'Contact',ct_h:'Showcase your next property.',
- ct_p:'Request a quote, or see the result on one of your own photos with the free first render.',
- ct_demo:'Fill in the form: you will receive our presentation with services and prices by email.',
+ ct_p:'Get the price list by email, or tell us about your project.',
+ ct_demo:'Fill in the form: you will immediately receive our services, packages and rates by email.',
  f_name:'Full name',f_company:'Company or firm',f_email:'Business email',f_phone:'Phone',f_opt:'(optional)',
- f_sector:'Sector',f_interest:'Interest',
- sectors:['Choose','Real estate agency','Construction company','Property developer','Architecture or engineering firm','Other'],
- interests:['No preference','Quote','Free first render'],
+ f_sector:'Sector',
+ sectors:['Choose','Real estate agency','Construction company','Designer, architecture or engineering firm','Other'],
+ 
  f_privacy:'I have read the privacy notice (text to be drafted before publication).',
- f_send:'Request a quote',
+ f_send:'Get the price list',
  f_err:'Please check the highlighted fields: name, company, a valid email and consent to the privacy notice are required.',
- f_ok:'Thank you! We have emailed you our presentation: please check your spam folder too.',
+ f_ok:'Thank you! We have emailed you the price list: please check your spam folder too.',
 f_fail:'Sending failed. Please try again shortly.',
  foot_note:'Staging images are illustrative representations of virtually furnished rooms.',
  play:'Play video',pause:'Pause video'
@@ -155,12 +157,6 @@ var lang='it';
 try{var q=new URLSearchParams(location.search).get('lang');var s=localStorage.getItem('hv_lang');lang=(q==='en'||q==='it')?q:(s==='en'||s==='it')?s:((navigator.language||'').toLowerCase().indexOf('it')===0?'it':'en');}catch(e){lang='it';}
 function t(k){return (T[lang][k]!==undefined?T[lang][k]:T.it[k]);}
 
-var fmt0,fmt2,tabSel=0;
-function setFmt(){
-  var loc=lang==='it'?'it-IT':'en-GB';
-  fmt0=new Intl.NumberFormat(loc,{style:'currency',currency:'EUR',maximumFractionDigits:0});
-  fmt2=new Intl.NumberFormat(loc,{style:'currency',currency:'EUR',minimumFractionDigits:2,maximumFractionDigits:2});
-}
 
 function applyStatic(){
   document.documentElement.lang=lang;
@@ -172,7 +168,6 @@ function applyStatic(){
   [].forEach.call(document.querySelectorAll('.lang button'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-lang')===lang);});
   /* selettori del modulo */
   fillSelect('f-set',t('sectors'),true);
-  fillSelect('f-int',t('interests'),false);
   /* tour: nomi e hotspot */
   if(window.__tourRefresh)window.__tourRefresh();
   /* pulsanti video */
@@ -190,40 +185,10 @@ function fillSelect(id,arr,firstEmpty){
 
 /* ======================= OFFERTA ======================= */
 function renderOffer(){
-  setFmt();
-  var tabs=document.getElementById('tabs'),pan=document.getElementById('pannello');
-  if(!tabs)return;
-  tabs.innerHTML='';
-  SERV.forEach(function(s,i){
-    var b=document.createElement('button');
-    b.type='button';b.className='tab';b.setAttribute('role','tab');
-    b.id='tab-'+s.id;b.setAttribute('aria-selected',i===tabSel);b.setAttribute('aria-controls','pannello');
-    b.textContent=t('sv_'+s.id);
-    b.addEventListener('click',function(){tabSel=i;renderOffer();});
-    tabs.appendChild(b);
-  });
-  var s=SERV[tabSel],pr=s.prezzi,base=pr[0],un=t('u_'+s.id);
-  pan.setAttribute('aria-labelledby','tab-'+s.id);
-  var h='<div class="svc-d"><p>'+t('d_'+s.id)+'</p><span class="badge">'+t('st_'+s.st)+'</span></div><div class="pk3">';
-  QTA.forEach(function(n,i){
-    var tot=pr[i],u=tot/n,sc=Math.round((1-tot/(base*n))*100),best=i===QTA.length-1,lab=n+' '+(n===1?un[0]:un[1]);
-    if(SHOW_PRICES){
-      h+='<div class="pk'+(best?' best':'')+'" role="group" aria-label="'+lab+'">'
-        +'<div class="fl">'+(best?t('best'):'')+'</div>'
-        +'<div class="q">'+lab+'</div>'
-        +'<div class="t">'+fmt0.format(tot)+'</div>'
-        +'<div class="u">'+fmt2.format(u)+' '+t('each')+'</div>'
-        +'<div class="s">'+(n>1?'\u2212'+sc+'% '+t('vs'):t('single'))+'</div></div>';
-    }else{
-      h+='<div class="pk'+(best?' best':'')+'" role="group" aria-label="'+lab+'">'
-        +'<div class="fl">'+(best?t('best'):'')+'</div>'
-        +'<div class="q">'+(n===1?t('pk_one'):t('pk_pack'))+'</div>'
-        +'<div class="t">'+n+'</div>'
-        +'<div class="u">'+(n===1?un[0]:un[1])+'</div>'
-        +'<div class="s">'+(n>1?t('pk_less'):t('pk_pdf'))+'</div></div>';
-    }
-  });
-  pan.innerHTML=h+'</div>';
+  var el=document.getElementById('elenco');if(!el)return;
+  el.innerHTML=SERV.map(function(s){
+    return '<li><div><h3>'+t('sv_'+s.id)+'</h3><p>'+t('x_'+s.id)+'</p></div><div class="el-d"><span>'+t('x_qta')+'</span>'+'</div></li>';
+  }).join('');
 }
 
 /* ======================= VIDEO ======================= */
@@ -317,11 +282,8 @@ if(box){
 /* ======================= MODULO (dimostrativo) ======================= */
 var f=document.getElementById('modulo');
 if(f){
-  var st=document.getElementById('stato'),sel=document.getElementById('f-int');
+  var st=document.getElementById('stato');
 var hp=document.createElement('input');hp.type='text';hp.name='sito_web';hp.tabIndex=-1;hp.autocomplete='off';hp.setAttribute('aria-hidden','true');hp.style.cssText='position:absolute;left:-9999px;width:1px;height:1px;opacity:0';f.appendChild(hp);
-  [].forEach.call(document.querySelectorAll('a[data-interesse]'),function(a){
-    a.addEventListener('click',function(){sel.selectedIndex=2;});
-  });
   f.addEventListener('submit',function(e){
     e.preventDefault();
     var bad=[];
@@ -360,4 +322,17 @@ st.className='stato err';st.textContent=t('f_fail');if(btn)btn.disabled=false;
   });
 });
 applyStatic();
+
+/* ======================= HERO: parte quando la pagina si vede ======================= */
+(function(){
+  var done=false;
+  function go(){
+    if(done)return;
+    if(document.visibilityState!=='visible'){document.addEventListener('visibilitychange',go,{once:true});return;}
+    done=true;
+    requestAnimationFrame(function(){requestAnimationFrame(function(){document.documentElement.classList.remove('hv-wait');});});
+  }
+  var fr=(document.fonts&&document.fonts.ready)?document.fonts.ready:Promise.resolve();
+  fr.then(go,go);setTimeout(go,1200);
+})();
 })();

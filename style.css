@@ -139,7 +139,6 @@ h3{font-size:1.15rem;font-weight:600;letter-spacing:-.015em}
 @keyframes rm_curt{0%,74%{opacity:0}77%{opacity:1}90%{opacity:1}97%,100%{opacity:0}}
 @keyframes rm_lt{0%,78%{opacity:0}81%{opacity:1}90%{opacity:1}97%,100%{opacity:0}}
 @keyframes rmf{0%{opacity:0}8%{opacity:1}90%{opacity:1}97%,100%{opacity:0}}
-@media(prefers-reduced-motion:reduce){.hero-i .cam{animation:none}.hero-i .pf,.hero-i .sp{animation:none;opacity:0}.hero-i .sd{display:none}.hero-i .halo{animation-name:rm_lamp;animation-timing-function:ease}.hero-i .fl0,.hero-i .wl0,.hero-i .wr0{animation-name:rmf;transform:none}.hero-i .sp{display:none}.hero-i .it_rug{animation-name:rm_rug;transform:none}.hero-i .it_sofa{animation-name:rm_sofa;transform:none}.hero-i .it_c1{animation-name:rm_c1;transform:none}.hero-i .it_c2{animation-name:rm_c2;transform:none}.hero-i .it_c3{animation-name:rm_c3;transform:none}.hero-i .it_arm{animation-name:rm_arm;transform:none}.hero-i .it_pot{animation-name:rm_pot;transform:none}.hero-i .it_tab{animation-name:rm_tab;transform:none}.hero-i .it_vase{animation-name:rm_vase;transform:none}.hero-i .it_book{animation-name:rm_book;transform:none}.hero-i .it_lamp{animation-name:rm_lamp;transform:none}.hero-i .it_leaves{animation-name:rm_leaves;transform:none}.hero-i .it_pic{animation-name:rm_pic;transform:none}.hero-i .it_win{animation-name:rm_win;transform:none}.hero-i .it_curt{animation-name:rm_curt;transform:none}.hero-i .it_lt{animation-name:rm_lt;transform:none}}
 @media(max-width:860px){.hero{grid-template-columns:1fr}.hero-i{min-height:300px;order:-1}}
 
 /* ---- sezioni ---- */
@@ -207,7 +206,7 @@ h3{font-size:1.15rem;font-weight:600;letter-spacing:-.015em}
 .pk .u{font-size:.9rem;opacity:.85}
 .pk .s{font-size:.8rem;font-weight:500;opacity:.75}
 @media(max-width:700px){.pk3{grid-template-columns:1fr}}
-.extra{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.6rem}
+.extra{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;margin-top:1.6rem}
 .extra>div{border-top:1px solid rgba(242,239,234,.3);padding-top:1rem}
 .extra h3{margin-bottom:.4rem}
 @media(max-width:700px){.extra{grid-template-columns:1fr}}
@@ -238,3 +237,17 @@ h3{font-size:1.15rem;font-weight:600;letter-spacing:-.015em}
 /* ---- piede ---- */
 .piede{background:#EFEDEA;border-top:1px solid var(--line);padding:2rem clamp(1rem,4vw,3.5rem);display:grid;gap:.4rem;font-size:.82rem;color:var(--ink-2)}
 .piede b{color:var(--ink);font-weight:600}
+
+/* ---- hero: attesa pagina visibile ---- */
+.hv-wait .hero-i *{animation-play-state:paused!important}
+/* ---- offerta compatta ---- */
+.elenco{list-style:none;padding:0;margin-top:2.2rem;border-top:1px solid rgba(242,239,234,.22)}
+.elenco li{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.15rem 0;border-bottom:1px solid rgba(242,239,234,.22)}
+.elenco p{color:rgba(242,239,234,.72)}
+.el-d{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:.5rem 1rem;font-size:.84rem;text-align:right}
+.premium{background:#F2EFEA;color:var(--night);padding:1.5rem 1.6rem;margin-top:1.6rem}
+.pr-k{font-size:.66rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--terra)}
+.listino{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.2rem;margin-top:1.8rem}
+.listino p{color:rgba(242,239,234,.72)}
+.offerta .listino .btn{background:#F2EFEA;color:var(--night);border-color:#F2EFEA}
+@media(max-width:620px){.elenco li{flex-direction:column;align-items:flex-start;gap:.4rem}.el-d{justify-content:flex-start;text-align:left}.offerta .listino .btn{width:100%;text-align:center}}
