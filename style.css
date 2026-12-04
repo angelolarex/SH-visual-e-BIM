@@ -251,3 +251,7 @@ h3{font-size:1.15rem;font-weight:600;letter-spacing:-.015em}
 .listino p{color:rgba(242,239,234,.72)}
 .offerta .listino .btn{background:#F2EFEA;color:var(--night);border-color:#F2EFEA}
 @media(max-width:620px){.elenco li{flex-direction:column;align-items:flex-start;gap:.4rem}.el-d{justify-content:flex-start;text-align:left}.offerta .listino .btn{width:100%;text-align:center}}
+
+/* intestazione su telefono con tre lingue: il logo porta già in cima */
+@media(max-width:520px){.top nav a[href="#top"]{display:none}.top nav{gap:.7rem}.top .brand{white-space:nowrap}.lang button{padding:.3rem .45rem;letter-spacing:.08em}}
+@media(max-width:360px){.top nav a{letter-spacing:.06em;font-size:.64rem}.top .brand span{font-size:.9rem}.top nav{gap:.5rem}.lang button{padding:.28rem .36rem;letter-spacing:.04em}}

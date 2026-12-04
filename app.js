@@ -1,4 +1,4 @@
-/* Home Visual · Real Estate: lingua IT/EN, offerta a pacchetti, demo interattive */
+/* Home Visual · Real Estate: lingua IT/EN/SQ, offerta a pacchetti, demo interattive */
 (function(){
 'use strict';
 var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -150,11 +150,78 @@ en:{
 f_fail:'Sending failed. Please try again shortly.',
  foot_note:'Staging images are illustrative representations of virtually furnished rooms.',
  play:'Play video',pause:'Pause video'
+},
+sq:{
+ x_home:'Imazhe dhe Virtual Staging',x_motion:'Video transformimi',x_tour:'Video për eksplorimin e ambienteve',x_tre_d:'Planimetri tredimensionale të mobiluara',
+ x_qta:'Paketa me 1, 3 ose 5',x_prem_k:'Zgjidhje e plotë',x_prem_p:'Imazhe, video, tur dhe 3D në një paketë të vetme e të koordinuar.',x_cta_h:'Tarifa të qarta. Paketa fleksibël.',x_cta_p:'Merrni dokumentin e plotë me të gjitha shërbimet, çmimet dhe kushtet e blerjes.',
+ title:'Home Visual | Vlerësoni pronat tuaja',
+ desc:'Virtual staging, video për prona, ture interaktive dhe pamje aksonometrike për agjenci imobiliare, kompani ndërtimi dhe projektues.',
+ nav_aria:'Seksionet',nav_home:'Kreu',nav_contact:'Kontakt',
+ hero_eye:'Vizualizime për pasuritë e paluajtshme',
+ hero_h1a:'Vlerësoni pronat tuaja.',hero_h1b:'Rritni mundësitë e shitjes.',
+ hero_lead:'Ndihmojmë agjencitë imobiliare, kompanitë e ndërtimit dhe projektuesit të shesin përmes imazheve, videove dhe përvojave interaktive që e bëjnë të dukshëm potencialin e çdo prone.',
+ hero_for:'Për agjenci imobiliare, kompani ndërtimi dhe projektues.',
+ hero_cta1:'Shikoni ofertën',hero_cta2:'Merrni listën e çmimeve',
+ hero_img:'Animacion: një dhomë bosh që mobilohet',before:'Para',after:'Pas',hero_a:'Bosh',hero_b:'Mobiluar virtualisht',
+ svc_eye:'Shërbimet',svc_h2a:'Katër mënyra',svc_h2b:'për të treguar potencialin.',
+ svc_lead:'Nga hapësira bosh te ambienti për t\'u jetuar: përmbajtje gati për njoftime, rrjete sociale dhe fushata.',
+ s1_h:'Ktheni një hapësirë bosh në një ambient për t\'u jetuar.',
+ s1_p:'Ndihmoni blerësit e mundshëm të imagjinojnë mundësitë e pronës përmes imazheve të mobiluara dhe krahasimeve interaktive.',
+ s1_n:'Tërhiqni për të krahasuar para dhe pas.',
+ ba_aria:'Krahasim para dhe pas',ba_range:'Pozicioni i rrëshqitësit: para dhe pas',
+ alt_furnished:'Dhomë ndenjeje e mobiluar',alt_empty:'E njëjta dhomë ndenjeje, bosh',
+ s2_h:'Hapësirat marrin jetë.',
+ s2_p:'Mobiliet shfaqen gradualisht, duke e transformuar pronën para syve të shikuesit. Përmbajtje dinamike të projektuara për të rënë në sy në rrjetet sociale dhe në fushatat reklamuese.',
+ fx_aria:'Efekti',fx1:'Shfaqje graduale',fx2:'Materializim',s2_vid:'Video: mobiliet shfaqen në një dhomë bosh',
+ s3_h:'Shëtitje virtuale përfshirëse.',
+ s3_p:'Shoqëroni blerësin e mundshëm nëpër ambiente. Një përvojë vizuale që tregon hapësirat, perspektivat dhe atmosferën e tyre.',
+ s3_vid:'Video: shëtitje në një apartament',
+ s4_h:'Eksploroni ambientet.',
+ s4_p:'Një përvojë interaktive që lejon eksplorimin e hapësirave në mënyrë të pavarur, përmes një linku të thjeshtë që ndahet me blerësit e mundshëm.',
+ s4_n:'Zgjidhni një pikë për të eksploruar. Demonstrim ilustrues nga imazhe sintetike, jo rindërtim 3D dhe jo tur fotografik i kalibruar.',
+ tour_aria:'Tur interaktiv: zgjidhni një pikë për të lëvizur',
+ n_A:'Dhoma e ndenjes',n_B:'Hapja',n_C:'Dhoma e ngrënies',
+ h_AB:'Drejt dhomës së ngrënies',h_BC:'Hyni në dhomën e ngrënies',h_BA:'Dhoma e ndenjes',h_CB:'Kthehuni te hapja',view:'Pamja: ',goto:'Shkoni te: ',
+ s5_h:'Pamje aksonometrike 3D të mobiluara.',
+ s5_p:'Bëni menjëherë të kuptueshme shpërndarjen e ambienteve. Një paraqitje tredimensionale e menduar për të vlerësuar edhe pronat që janë ende në fazë projektimi ose ndërtimi.',
+ s5_n:'Shembull ilustrues: gjeometritë dhe përmasat janë orientuese. Për një paraqitje në shkallë nevojitet një planimetri me përmasa ose një model dhe një verifikim gjeometrik.',
+ alt_axo:'Pamje aksonometrike pa çati e një apartamenti me dhomë ndenjeje dhe dhomë ngrënieje të mobiluara',
+ of_eye:'Shërbimet dhe paketat',of_h2a:'Zgjidhni si të vlerësoni',of_h2b:'hapësirat tuaja.',
+ of_lead:'Imazhe, video dhe paraqitje 3D. Blini përmbajtje të veçanta, zgjidhni një paketë ose kombinoni disa shërbime për një prezantim të plotë.',pk_one:'Veçmas',pk_pack:'Paketë',pk_less:'Kosto më e ulët për njësi',pk_pdf:'Çmimi në listën PDF',
+ of_tabs:'Shërbimet',
+ sv_home:'Visual Home',sv_motion:'Visual Motion',sv_tour:'Visual Tour',sv_tre_d:'Visual 3D',
+ d_home:'Virtual staging i fotos suaj, para/pas dhe rrëshqitës vertikal interaktiv.',
+ d_motion:'Staging i përfshirë dhe reel vertikal 8 sekonda me mobiliet që shfaqen në dhomë.',
+ d_tour:'Sekuencë 8 sekonda në ecje, nga foto të gatshme. Staging me pagesë shtesë.',
+ d_tre_d:'Pamje aksonometrike e apartamentit, duke u nisur nga planimetria.',
+ u_home:['render','rendera'],u_motion:['video','video'],u_tour:['sekuencë','sekuenca'],u_tre_d:['pronë','prona'],
+ st_val:'Në lançim · për t\'u vlerësuar',st_inv:'Në vlerësim',
+ each:'secila',single:'Veçmas',vs:'kundrejt blerjes veçmas',best:'Më e leverdishme',
+ of_same_h:'Kushte të qarta',of_same_p:'Në porosi përfshihet një rishikim i kufizuar; gabimet tona korrigjohen pa kosto. Visual Home, Motion dhe Tour: paketat vlejnë për të njëjtën pronë dhe të njëjtin stil.',
+ of_note:'Për nevoja specifike dhe projekte të personalizuara, na kontaktoni. Staging dhe turet janë paraqitje ilustruese të ambienteve të mobiluara virtualisht.',
+ of_cta:'Merrni listën e çmimeve',
+ how_eye:'Procesi',how_h:'Si funksionon.',
+ how1_h:'Ndani materialin',how1_p:'Na dërgoni fotografi, rendera ose planimetri, sipas shërbimit të kërkuar.',
+ how2_h:'Përcaktojmë rezultatin',how2_p:'Vlerësojmë materialin dhe biem dakord për përmbajtjen më të përshtatshme për pronën tuaj.',
+ how3_h:'Merrni përmbajtjet',how3_p:'Imazhe dhe video gati për komunikimin tuaj, me personalizimin e rënë dakord.',
+ ct_eye:'Kontakt',ct_h:'Vlerësoni pronën tuaj të radhës.',
+ ct_p:'Merrni listën e çmimeve me email, ose na tregoni për projektin tuaj.',
+ ct_demo:'Plotësoni formularin: do të merrni menjëherë me email dokumentin me shërbimet, paketat dhe tarifat (në anglisht).',
+ f_name:'Emri dhe mbiemri',f_company:'Kompania ose studioja',f_email:'Email profesional',f_phone:'Telefoni',f_opt:'(opsionale)',
+ f_sector:'Sektori',
+ sectors:['Zgjidhni','Agjenci imobiliare','Kompani ndërtimi','Projektues ose studio arkitekture/inxhinierie','Tjetër'],
+ f_privacy:'Kam lexuar njoftimin e privatësisë (teksti do të hartohet para publikimit).',
+ f_send:'Merrni listën e çmimeve',
+ f_err:'Kontrolloni fushat e shënuara: nevojiten emri, kompania, një email i vlefshëm dhe pranimi i njoftimit të privatësisë.',
+ f_ok:'Faleminderit! Ju dërguam me email listën e çmimeve (në anglisht): kontrolloni edhe dosjen spam.',
+ f_fail:'Dërgimi dështoi. Provoni përsëri pas pak.',
+ foot_note:'Imazhet e staging janë paraqitje ilustruese të ambienteve të mobiluara virtualisht.',
+ play:'Luaj videon',pause:'Ndalo videon'
 }};
 
 /* ======================= LINGUA ======================= */
 var lang='it';
-try{var q=new URLSearchParams(location.search).get('lang');var s=localStorage.getItem('hv_lang');lang=(q==='en'||q==='it')?q:(s==='en'||s==='it')?s:((navigator.language||'').toLowerCase().indexOf('it')===0?'it':'en');}catch(e){lang='it';}
+try{var ok=function(x){return x==='it'||x==='en'||x==='sq';};var q=new URLSearchParams(location.search).get('lang');var s=localStorage.getItem('hv_lang');var n=(navigator.language||'').toLowerCase().slice(0,2);lang=ok(q)?q:ok(s)?s:ok(n)?n:'en';}catch(e){lang='it';}
 function t(k){return (T[lang][k]!==undefined?T[lang][k]:T.it[k]);}
 
 
@@ -304,7 +371,9 @@ var fd=new URLSearchParams();
 if(!el.name)return;
 if(el.type==='checkbox'){fd.append(el.name,el.checked?'on':'');}else{fd.append(el.name,el.value);}
 });
-fd.append('lang',lang);fd.append('pagina',location.href);
+/* albanese: il listino PDF e l'email automatica sono per ora in inglese; la lingua scelta resta nel campo pagina */
+var pag=new URL(location.href);pag.searchParams.set('lang',lang);
+fd.append('lang',lang==='sq'?'en':lang);fd.append('pagina',pag.href);
 fetch('https://script.google.com/macros/s/AKfycbyjo2irTQYU3GnHCZhw1qv4KQeccfx7jmONrfFO1eKmi8vCd5kwS4ewgwjIOVwjwJi62w/exec',{method:'POST',mode:'no-cors',body:fd}).then(function(){
 st.className='stato demo';st.textContent=t('f_ok');f.reset();if(btn)btn.disabled=false;
 }).catch(function(){
