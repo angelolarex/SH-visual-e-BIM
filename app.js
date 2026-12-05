@@ -80,6 +80,9 @@ it:{
  f_err:'Controlla i campi evidenziati: servono nome, azienda, email valida e il consenso all\'informativa.',
  f_ok:'Grazie! Ti abbiamo inviato il listino via email: controlla anche la cartella spam.',
 f_fail:'Invio non riuscito. Riprova tra poco.',
+ svc_cta_h:'Vuoi vedere i tuoi immobili così?',
+ svc_cta:'Ricevi il tuo listino prezzi',
+ foot_co:'Angelo Larecchiuta · ditta individuale · NIPT M62221010C · Rruga Jorgo Plaku, nr. 1, Shkalla B, B20/B, Tirana, Albania',
  foot_note:'Le immagini di staging sono rappresentazioni illustrative di ambienti arredati virtualmente.',
  play:'Riproduci il video',pause:'Metti in pausa il video'
 },
@@ -148,6 +151,9 @@ en:{
  f_err:'Please check the highlighted fields: name, company, a valid email and consent to the privacy notice are required.',
  f_ok:'Thank you! We have emailed you the price list: please check your spam folder too.',
 f_fail:'Sending failed. Please try again shortly.',
+ svc_cta_h:'Want to see your properties like this?',
+ svc_cta:'Get your price list',
+ foot_co:'Angelo Larecchiuta · sole proprietorship · Tax ID (NIPT) M62221010C · Rruga Jorgo Plaku, nr. 1, Shkalla B, B20/B, Tirana, Albania',
  foot_note:'Staging images are illustrative representations of virtually furnished rooms.',
  play:'Play video',pause:'Pause video'
 },
@@ -215,6 +221,9 @@ sq:{
  f_err:'Kontrolloni fushat e shënuara: nevojiten emri, kompania, një email i vlefshëm dhe pranimi i njoftimit të privatësisë.',
  f_ok:'Faleminderit! Ju dërguam me email listën e çmimeve: kontrolloni edhe dosjen spam.',
  f_fail:'Dërgimi dështoi. Provoni përsëri pas pak.',
+ svc_cta_h:'Doni t’i shihni pronat tuaja kështu?',
+ svc_cta:'Merrni listën tuaj të çmimeve',
+ foot_co:'Angelo Larecchiuta · person fizik · NIPT M62221010C · Rruga Jorgo Plaku, nr. 1, Shkalla B, B20/B, Tiranë, Shqipëri',
  foot_note:'Imazhet e staging janë paraqitje ilustruese të ambienteve të mobiluara virtualisht.',
  play:'Luaj videon',pause:'Ndalo videon'
 }};
