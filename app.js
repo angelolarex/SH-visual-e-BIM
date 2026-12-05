@@ -68,14 +68,14 @@ it:{
  how1_h:'Condividi il materiale',how1_p:'Inviaci fotografie, render o planimetrie in base al servizio richiesto.',
  how2_h:'Definiamo il risultato',how2_p:'Valutiamo il materiale e concordiamo il contenuto più adatto al tuo immobile.',
  how3_h:'Ricevi i contenuti',how3_p:'Immagini e video pronti per la tua comunicazione, con personalizzazione concordata.',
- ct_eye:'Contatti',ct_h:'Valorizza il tuo prossimo immobile.',
+ promo_close:'Chiudi',ct_eye:'Contatti',ct_h:'Valorizza il tuo prossimo immobile.',
  ct_p:'Ricevi il listino prezzi via email, oppure raccontaci il tuo progetto.',
  ct_demo:'Compila il modulo: riceverai subito via email il documento con servizi, pacchetti e tariffe.',
- f_name:'Nome e cognome',f_company:'Azienda o studio',f_email:'Email professionale',f_phone:'Telefono',f_opt:'(facoltativo)',
+ f_name:'Nome e cognome',f_company:'Azienda o studio',f_email:'Email',f_phone:'Telefono',f_opt:'(facoltativo)',
  f_sector:'Settore',
  sectors:['Scegli','Agenzia immobiliare','Impresa di costruzione','Progettista o studio di architettura/ingegneria','Altro'],
  
- f_privacy:'Ho letto l\'informativa sulla privacy (testo da redigere prima della pubblicazione).',
+ f_privacy:'Ho letto l\'informativa sulla privacy.',f_privacy_a:'Leggi',foot_priv:'Informativa privacy',
  f_send:'Ricevi il listino prezzi',
  f_err:'Controlla i campi evidenziati: servono nome, azienda, email valida e il consenso all\'informativa.',
  f_ok:'Grazie! Ti abbiamo inviato il listino via email: controlla anche la cartella spam.',
@@ -139,14 +139,14 @@ en:{
  how1_h:'Share your material',how1_p:'Send us photos, renders or floor plans, depending on the service you need.',
  how2_h:'We define the result',how2_p:'We review the material and agree on the content that best suits your property.',
  how3_h:'Receive your content',how3_p:'Images and videos ready for your communication, with agreed customization.',
- ct_eye:'Contact',ct_h:'Showcase your next property.',
+ promo_close:'Close',ct_eye:'Contact',ct_h:'Showcase your next property.',
  ct_p:'Get the price list by email, or tell us about your project.',
  ct_demo:'Fill in the form: you will immediately receive our services, packages and rates by email.',
- f_name:'Full name',f_company:'Company or firm',f_email:'Business email',f_phone:'Phone',f_opt:'(optional)',
+ f_name:'Full name',f_company:'Company or firm',f_email:'Email',f_phone:'Phone',f_opt:'(optional)',
  f_sector:'Sector',
  sectors:['Choose','Real estate agency','Construction company','Designer, architecture or engineering firm','Other'],
  
- f_privacy:'I have read the privacy notice (text to be drafted before publication).',
+ f_privacy:'I have read the privacy notice.',f_privacy_a:'Read it',foot_priv:'Privacy notice',
  f_send:'Get the price list',
  f_err:'Please check the highlighted fields: name, company, a valid email and consent to the privacy notice are required.',
  f_ok:'Thank you! We have emailed you the price list: please check your spam folder too.',
@@ -210,13 +210,13 @@ sq:{
  how1_h:'Ndani materialin',how1_p:'Na dërgoni fotografi, rendera ose planimetri, sipas shërbimit të kërkuar.',
  how2_h:'Përcaktojmë rezultatin',how2_p:'Vlerësojmë materialin dhe biem dakord për përmbajtjen më të përshtatshme për pronën tuaj.',
  how3_h:'Merrni përmbajtjet',how3_p:'Imazhe dhe video gati për komunikimin tuaj, me personalizimin e rënë dakord.',
- ct_eye:'Kontakt',ct_h:'Vlerësoni pronën tuaj të radhës.',
+ promo_close:'Mbyll',ct_eye:'Kontakt',ct_h:'Vlerësoni pronën tuaj të radhës.',
  ct_p:'Merrni listën e çmimeve me email, ose na tregoni për projektin tuaj.',
  ct_demo:'Plotësoni formularin: do të merrni menjëherë me email dokumentin me shërbimet, paketat dhe tarifat.',
- f_name:'Emri dhe mbiemri',f_company:'Kompania ose studioja',f_email:'Email profesional',f_phone:'Telefoni',f_opt:'(opsionale)',
+ f_name:'Emri dhe mbiemri',f_company:'Kompania ose studioja',f_email:'Email',f_phone:'Telefoni',f_opt:'(opsionale)',
  f_sector:'Sektori',
  sectors:['Zgjidhni','Agjenci imobiliare','Kompani ndërtimi','Projektues ose studio arkitekture/inxhinierie','Tjetër'],
- f_privacy:'Kam lexuar njoftimin e privatësisë (teksti do të hartohet para publikimit).',
+ f_privacy:'Kam lexuar njoftimin e privatësisë.',f_privacy_a:'Lexoje',foot_priv:'Njoftimi i privatësisë',
  f_send:'Merrni listën e çmimeve',
  f_err:'Kontrolloni fushat e shënuara: nevojiten emri, kompania, një email i vlefshëm dhe pranimi i njoftimit të privatësisë.',
  f_ok:'Faleminderit! Ju dërguam me email listën e çmimeve: kontrolloni edhe dosjen spam.',
@@ -239,6 +239,8 @@ function applyStatic(){
   document.title=t('title');
   var md=document.querySelector('meta[name=description]');if(md)md.setAttribute('content',t('desc'));
   [].forEach.call(document.querySelectorAll('[data-i18n]'),function(e){e.textContent=t(e.getAttribute('data-i18n'));});
+  [].forEach.call(document.querySelectorAll('a[data-priv]'),function(e){e.href='privacy.html?lang='+lang;});
+  [].forEach.call(document.querySelectorAll('[data-i18n-ph]'),function(e){e.placeholder=t(e.getAttribute('data-i18n-ph'));});
   [].forEach.call(document.querySelectorAll('[data-i18n-aria]'),function(e){e.setAttribute('aria-label',t(e.getAttribute('data-i18n-aria')));});
   [].forEach.call(document.querySelectorAll('[data-i18n-alt]'),function(e){e.setAttribute('alt',t(e.getAttribute('data-i18n-alt')));});
   [].forEach.call(document.querySelectorAll('.lang button'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-lang')===lang);});
@@ -422,4 +424,42 @@ applyStatic();
   var fr=(document.fonts&&document.fonts.ready)?document.fonts.ready:Promise.resolve();
   fr.then(go,go);setTimeout(go,1200);
 })();
+})();
+
+// Riquadro promo: sale dal basso dopo il primo scorrimento
+(function(){
+  var box=document.getElementById('promo');if(!box)return;
+  var chiuso=false;try{chiuso=sessionStorage.getItem('hv_promo')==='no';}catch(e){}
+  if(chiuso)return;
+  var zone=[document.querySelector('.invito'),document.getElementById('contatti'),document.querySelector('footer.piede')];
+  function aggiorna(){
+    if(chiuso)return;
+    var h=window.innerHeight;
+    var coperto=zone.some(function(z){if(!z)return false;var r=z.getBoundingClientRect();return r.top<h*0.85&&r.bottom>0;});
+    box.classList.toggle('su',window.scrollY>160&&!coperto);
+  }
+  document.getElementById('promo-x').addEventListener('click',function(){
+    chiuso=true;box.classList.remove('su');try{sessionStorage.setItem('hv_promo','no');}catch(e){}
+  });
+  // i dati scritti nel riquadro passano al modulo completo, che fa controlli e invio
+  var mini=document.getElementById('promo-form'),main=document.getElementById('modulo');
+  mini.addEventListener('submit',function(e){
+    e.preventDefault();
+    var pc=window.matchMedia('(min-width:821px)').matches,manca=null;
+    ['nome','azienda','email','privacy'].forEach(function(n){
+      var el=mini.elements[n];if(!pc&&n!=='email')return;
+      var ko=n==='privacy'?!el.checked:!el.value.trim();
+      if(n==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim()))ko=true;
+      el.setAttribute('aria-invalid',ko?'true':'false');if(ko&&!manca)manca=el;
+    });
+    if(manca){manca.focus();return;}
+    ['nome','azienda','email'].forEach(function(n){var v=mini.elements[n].value.trim();if(v)main.elements[n].value=v;});
+    if(pc)main.elements.privacy.checked=true;
+    document.getElementById('contatti').scrollIntoView({behavior:'smooth'});
+    if(pc)main.requestSubmit();
+    else setTimeout(function(){var x=main.elements.nome.value?main.elements.azienda:main.elements.nome;x.focus({preventScroll:true});},700);
+  });
+  window.addEventListener('scroll',aggiorna,{passive:true});
+  window.addEventListener('resize',aggiorna);
+  aggiorna();
 })();

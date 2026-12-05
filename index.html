@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=0512b">
+<link rel="stylesheet" href="style.css?v=0512e">
 <script>document.documentElement.classList.add("hv-wait");setTimeout(function(){document.documentElement.classList.remove("hv-wait")},4000);</script>
 </head>
 <body>
@@ -180,18 +180,30 @@
     <div class="campo" style="grid-column:1/-1"><label for="f-set" data-i18n="f_sector"></label>
       <select id="f-set" name="settore"></select></div>
     <input type="hidden" name="interesse" value="Nessuna preferenza">
-    <div class="check"><input id="f-priv" name="privacy" type="checkbox" required><label for="f-priv" data-i18n="f_privacy"></label></div>
+    <div class="check"><input id="f-priv" name="privacy" type="checkbox" required><label for="f-priv" data-i18n="f_privacy"></label> <a class="priv-a" data-priv href="privacy.html" target="_blank" rel="noopener" data-i18n="f_privacy_a"></a></div>
     <div class="invio"><button class="btn" type="submit" data-i18n="f_send"></button></div>
     <p class="stato" id="stato" role="status" aria-live="polite"></p>
   </form>
 </div></section>
 </main>
 
+<aside class="promo" id="promo" aria-labelledby="promo-h">
+  <button class="promo-x" type="button" id="promo-x" data-i18n-aria="promo_close">×</button>
+  <form class="promo-in" id="promo-form" novalidate>
+    <p class="promo-h" id="promo-h" data-i18n="ct_h"></p>
+    <input class="solo-pc" name="nome" type="text" autocomplete="name" data-i18n-ph="f_name" data-i18n-aria="f_name">
+    <input class="solo-pc" name="azienda" type="text" autocomplete="organization" data-i18n-ph="f_company" data-i18n-aria="f_company">
+    <input name="email" type="email" autocomplete="email" data-i18n-ph="f_email" data-i18n-aria="f_email">
+    <button class="btn" type="submit" data-i18n="f_send"></button>
+    <div class="promo-priv solo-pc"><label><input name="privacy" type="checkbox"> <span data-i18n="f_privacy"></span></label> <a class="priv-a" data-priv href="privacy.html" target="_blank" rel="noopener" data-i18n="f_privacy_a"></a></div>
+  </form>
+</aside>
+
 <footer class="piede">
   <span><b>Home Visual</b> · Real Estate</span>
   <span data-i18n="foot_note"></span>
-  <span class="ditta"><span data-i18n="foot_co"></span> · <a href="mailto:shapeless.a@gmail.com">shapeless.a@gmail.com</a></span>
+  <span class="ditta"><span data-i18n="foot_co"></span> · <a href="mailto:shapeless.a@gmail.com">shapeless.a@gmail.com</a> · <a data-priv href="privacy.html" data-i18n="foot_priv"></a></span>
 </footer>
-<script src="app.js?v=0512b"></script>
+<script src="app.js?v=0512e"></script>
 </body>
 </html>
