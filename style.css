@@ -280,3 +280,13 @@ h3{font-size:1.15rem;font-weight:600;letter-spacing:-.015em}
 .promo-x:hover{opacity:1}
 @media(max-width:820px){.promo .solo-pc{display:none}.promo-in{grid-template-columns:1fr;gap:.6rem}.promo-h{font-size:1.15rem}.promo .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){.promo,.promo.su{transition:none}}
+
+/* Banner consenso */
+.cookie{position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:60;max-width:760px;margin:0 auto;display:flex;flex-wrap:wrap;gap:.75rem 1rem;align-items:center;justify-content:space-between;background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:0 10px 36px rgba(0,0,0,.24);padding:.85rem 1rem;font:300 .9rem/1.45 var(--f)}
+.cookie[hidden]{display:none}
+.cookie p{margin:0;flex:1 1 260px}
+.cookie a{color:inherit}
+.cookie div{display:flex;gap:.5rem}
+.cookie button{font:600 .85rem var(--f);padding:.6rem 1.1rem;border:1px solid var(--ink);background:var(--paper);color:var(--ink);cursor:pointer}
+.cookie button:hover{background:var(--ink);color:var(--paper)}
+.cookie-pref{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}

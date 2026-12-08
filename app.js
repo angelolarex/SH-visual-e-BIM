@@ -385,7 +385,7 @@ if(el.type==='checkbox'){fd.append(el.name,el.checked?'on':'');}else{fd.append(e
 var pag=new URL(location.href);pag.searchParams.set('lang',lang);
 fd.append('lang',lang);fd.append('pdf_lang',pdfLang());fd.append('pagina',pag.href);
 fetch('https://script.google.com/macros/s/AKfycbyjo2irTQYU3GnHCZhw1qv4KQeccfx7jmONrfFO1eKmi8vCd5kwS4ewgwjIOVwjwJi62w/exec',{method:'POST',mode:'no-cors',body:fd}).then(function(){
-st.className='stato demo';st.textContent=t('f_ok');f.reset();if(btn)btn.disabled=false;
+st.className='stato demo';st.textContent=t('f_ok');if(!hp.value&&window.hvLead)window.hvLead();f.reset();if(btn)btn.disabled=false;
 }).catch(function(){
 st.className='stato err';st.textContent=t('f_fail');if(btn)btn.disabled=false;
 });
@@ -462,4 +462,47 @@ applyStatic();
   window.addEventListener('scroll',aggiorna,{passive:true});
   window.addEventListener('resize',aggiorna);
   aggiorna();
+})();
+
+// Consenso e pixel Meta "Home Visual": il pixel si carica solo dopo "Accetta"
+(function(){
+  var ID='1923423868835719',KEY='hv_consenso',caricato=false;
+  var T={
+    it:['Usiamo il pixel di Meta per misurare le nostre pubblicit\u00e0. Si attiva solo se accetti.','Accetta','Rifiuta','Informativa','Preferenze cookie'],
+    en:['We use the Meta pixel to measure our ads. It is activated only if you accept.','Accept','Reject','Privacy notice','Cookie settings'],
+    sq:['P\u00ebrdorim pikselin e Meta-s p\u00ebr t\u00eb matur reklamat tona. Aktivizohet vet\u00ebm n\u00ebse e pranoni.','Prano','Refuzo','Privat\u00ebsia','Cil\u00ebsimet e cookies']
+  };
+  function lg(){var l=(document.documentElement.lang||'it').slice(0,2);return T[l]?l:'it';}
+  function leggi(){try{return localStorage.getItem(KEY);}catch(e){return null;}}
+  function scrivi(v){try{localStorage.setItem(KEY,v);}catch(e){}}
+  function carica(){
+    if(caricato){window.fbq('consent','grant');return;}
+    caricato=true;
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    window.fbq('init',ID);window.fbq('track','PageView');
+  }
+  window.hvLead=function(){if(leggi()==='si'&&window.fbq)window.fbq('track','Lead');};
+  var box=document.createElement('div');box.className='cookie';box.hidden=true;box.setAttribute('role','dialog');box.setAttribute('aria-label','Cookie');
+  box.innerHTML='<p><span></span> <a href="privacy.html" target="_blank" rel="noopener"></a></p><div><button type="button" data-c="si"></button><button type="button" data-c="no"></button></div>';
+  document.body.appendChild(box);
+  var piede=document.querySelector('footer.piede .ditta'),pref=document.createElement('button');
+  pref.type='button';pref.className='cookie-pref';
+  if(piede){piede.appendChild(document.createTextNode(' \u00b7 '));piede.appendChild(pref);}
+  function testi(){
+    var l=lg(),x=T[l];
+    box.querySelector('span').textContent=x[0];
+    box.querySelector('[data-c="si"]').textContent=x[1];
+    box.querySelector('[data-c="no"]').textContent=x[2];
+    var a=box.querySelector('a');a.textContent=x[3];a.href='privacy.html?lang='+l+'#'+l;
+    pref.textContent=x[4];
+  }
+  testi();
+  new MutationObserver(testi).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+  box.addEventListener('click',function(e){
+    var v=e.target.getAttribute&&e.target.getAttribute('data-c');if(!v)return;
+    scrivi(v);box.hidden=true;
+    if(v==='si')carica();else if(window.fbq)window.fbq('consent','revoke');
+  });
+  pref.addEventListener('click',function(){box.hidden=false;});
+  if(leggi()==='si')carica();else if(leggi()!=='no')box.hidden=false;
 })();
