@@ -22,6 +22,14 @@ h2{font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.15;letter-spacing:-.02em;mar
 .hero p{margin:18px 0 26px;color:var(--mut);font-size:1.1rem;max-width:44ch}
 .occhiello{color:var(--acc);font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
 .sotto{margin-top:12px;font-size:.88rem;color:var(--mut)}
+.passo{position:absolute;left:0;right:0;top:0;padding:18px 16px 30px;text-align:center;color:#fff;pointer-events:none;background:linear-gradient(rgba(12,30,28,.85),rgba(12,30,28,0))}
+.passo strong{display:block;font-size:clamp(1.15rem,2.2vw,1.6rem);line-height:1.2;letter-spacing:-.01em}
+.file{display:flex;justify-content:center;gap:8px;margin-top:10px}
+.file i{font-style:normal;font-weight:700;font-size:.75rem;letter-spacing:.08em;background:#fff;color:var(--ink);border-radius:6px;padding:4px 10px;transition:opacity .3s}
+.passo.avanti .file{opacity:0}
+.carte{position:absolute;left:12px;right:12px;bottom:12px;top:62%;display:flex;gap:10px;justify-content:center;align-items:flex-end;pointer-events:none;opacity:0;transform:translateY(24px);transition:opacity .35s,transform .35s}
+.carte img{width:calc(50% - 5px);height:100%;min-height:0;object-fit:cover;object-position:top;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.45);background:#fff}
+.carte img+img{object-position:50% 80%}.carte.su{opacity:1;transform:none}
 .btn{display:inline-block;background:var(--acc);color:#fff;border:0;border-radius:8px;padding:15px 24px;font:700 1rem/1.2 inherit;font-family:inherit;text-decoration:none;cursor:pointer}
 .hero video{width:100%;max-width:380px;justify-self:center;border-radius:16px;aspect-ratio:9/16;background:#e3ded6}
 .scuro{background:var(--night);color:#f2efea;padding:56px 0}
@@ -53,22 +61,24 @@ footer{background:var(--ink);color:#f2efea;padding:28px 0;font-size:.88rem}
 .vetrina figure.d{opacity:.13;transform:translate3d(50%,0,-260px) rotateY(-42deg);z-index:2}
 .comandi{display:flex;justify-content:center;gap:8px;margin-top:16px}
 .comandi button{min-width:44px;min-height:44px;padding:0 16px;background:none;border:1px solid var(--acc);color:var(--ink);font:600 .8rem inherit;cursor:pointer}
-@media(max-width:760px){.demo{grid-template-columns:minmax(0,1fr)}.palco{height:110vw;min-height:360px}.palco.casa{height:96vw;min-height:340px}.vetrina{height:88vw}.vetrina figure{left:7%;width:86%}.titolo{min-height:6.6rem}}
-@media(max-width:760px){.hero,.g,.g3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.demo{grid-template-columns:minmax(0,1fr)}.palco{height:110vw;min-height:360px}.palco.casa{height:96vw;min-height:340px}.hero h1{font-size:1.85rem}.vetrina{height:88vw}.vetrina figure{left:7%;width:86%}.titolo{min-height:6.6rem}}
+@media(max-width:760px){.hero,.g,.g3{grid-template-columns:minmax(0,1fr)}
+.hero{display:flex;flex-direction:column;align-items:stretch;gap:0;padding-top:8px}.testa{display:contents}
+.hero .occhiello{order:1}.hero h1{order:2}.hero .palco{order:3;margin-top:16px;flex:none}.hero .btn{order:4;align-self:flex-start;margin-top:14px}.hero p{order:5;margin-bottom:0}.hero .sotto{order:6}}
 </style>
 </head>
 <body>
 <header class="w"><a class="brand" href="bim.html">Shapeless Visual <b>BIM</b></a><a class="h" href="index.html">Visual per immobili</a></header>
 <main>
 <div class="w hero">
-<div>
-<div class="occhiello">Visual 3D e BIM</div>
-<h1>La complessità del progetto, resa visibile.</h1>
-<p>Trasformiamo i tuoi disegni in modelli 3D e BIM. Supportiamo studi di progettazione e imprese con modellazione, tavole e coordinamento.</p>
+<div class="testa">
+<div class="occhiello">La complessità del progetto, resa visibile</div>
+<h1>Dai tuoi disegni ai modelli 3D e BIM.</h1>
+<p>Ci mandi PDF, DWG o piante: noi modelliamo. Supportiamo studi di progettazione e imprese con modellazione, tavole e coordinamento.</p>
 <a class="btn" href="#richiesta">Richiedi il listino</a>
 <div class="sotto">Offerta a corpo: perimetro e prezzo scritti prima di iniziare.</div>
 </div>
-<div class="palco casa" data-modello="media/bim-villa3d.bin" data-az="32" data-el="26" data-d="0.74" data-pianta="1"><canvas aria-label="La pianta di una villa si disegna e il modello 3D si costruisce"></canvas><span class="tag">Dal disegno al modello</span></div>
+<div class="palco casa" data-modello="media/bim-villa3d.bin" data-az="32" data-el="26" data-d="0.74" data-pianta="1"><canvas aria-label="Da un disegno in pianta nasce il modello 3D di una villa"></canvas><div class="passo"><strong>Ci mandi i tuoi disegni</strong><span class="file"><i>PDF</i><i>DWG</i><i>Pianta</i></span></div><div class="carte"><img src="media/bim-tavola.jpg" alt=""><img src="media/bim-computo.jpg" alt=""></div></div>
 </div>
 
 <section class="scorri" id="progetti" aria-label="Progetti">
@@ -160,7 +170,7 @@ async function carica(){
  var tutti=new Set();parti.forEach(function(q){if(q)q.t.forEach(function(x){tutti.add(x)})});
  var ord=Array.from(tutti).sort(function(a,b){return a-b}),pos={};ord.forEach(function(x,k){pos[x]=k/Math.max(1,ord.length-1)});
  var R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});R.setPixelRatio(Math.min(2,devicePixelRatio));
- R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;var sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,1,.5,500),u={value:0};
+ R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;var sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,1,.5,500),u={value:0},uY={value:0},uS={value:0};
  sc.add(new THREE.HemisphereLight(0xffffff,0x3a4a48,.85));
  var sole=new THREE.DirectionalLight(0xfff1e0,1.25);sole.position.set(6,10,8);sc.add(sole);
  parti.forEach(function(q,g){
@@ -170,45 +180,71 @@ async function carica(){
   for(k=0;k<q.t.length;k++)T[k]=pos[q.t[k]];
   geo.setAttribute('position',new THREE.BufferAttribute(P,3));geo.setAttribute('color',new THREE.BufferAttribute(C,3));geo.setAttribute('nasce',new THREE.BufferAttribute(T,1));geo.setIndex(new THREE.BufferAttribute(q.i,1));
   var m=new THREE.MeshStandardMaterial({vertexColors:true,flatShading:true,roughness:.55,metalness:.05,side:THREE.DoubleSide,transparent:g===1,opacity:g===1?.3:1,depthWrite:g===0});
-  m.onBeforeCompile=function(s){s.uniforms.uT=u;
-   s.vertexShader='attribute float nasce;uniform float uT;varying float vP;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvP=clamp((uT-nasce)/0.12,0.0,1.0);transformed.y+=(1.0-vP)*(1.0-vP)*1.2;');
+  m.onBeforeCompile=function(s){s.uniforms.uT=u;s.uniforms.uY=uY;s.uniforms.uS=uS;
+   s.vertexShader='attribute float nasce;uniform float uT,uY,uS;varying float vP;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvP=clamp((uT-nasce)/0.12,0.0,1.0);transformed.y=uS>0.5?uY+(transformed.y-uY)*vP*vP*(3.0-2.0*vP):transformed.y+(1.0-vP)*(1.0-vP)*1.2;');
    s.fragmentShader='varying float vP;\n'+s.fragmentShader.replace('void main() {','void main() {\nif(vP<=0.001)discard;')};
   sc.add(new THREE.Mesh(geo,m));
  });
- var piano=null,nseg=0;
+ var piano=null,foglio=null,centro=new THREE.Vector3(),lato=1,passo=box.querySelector('.passo'),fase=-1,carte=box.querySelector('.carte');
  if(box.dataset.pianta&&parti[0]){
-  var q=parti[0],S=h.s,y0=Infinity,k;
-  for(k=1;k<q.p.length;k+=3)y0=Math.min(y0,q.p[k]*S);
+  var S=h.s,y0=Infinity,k;
+  for(k=1;k<parti[0].p.length;k+=3)y0=Math.min(y0,parti[0].p[k]*S);
   var taglio=y0+1.5,segs=[];
-  for(k=0;k<q.i.length;k+=3){
-   var v=[q.i[k],q.i[k+1],q.i[k+2]].map(function(j){return [q.p[j*3]*S,q.p[j*3+1]*S,q.p[j*3+2]*S]}),pt=[];
-   for(var e=0;e<3;e++){var A=v[e],B=v[(e+1)%3];if((A[1]-taglio)*(B[1]-taglio)<0){var f=(taglio-A[1])/(B[1]-A[1]);pt.push([A[0]+(B[0]-A[0])*f,A[2]+(B[2]-A[2])*f])}}
-   if(pt.length===2)segs.push(pt);
-  }
-  segs.sort(function(a,b){return (a[0][0]-a[0][1])-(b[0][0]-b[0][1])});
-  var LP=new Float32Array(segs.length*6);
-  segs.forEach(function(g,j){LP.set([g[0][0],y0+.45,g[0][1],g[1][0],y0+.45,g[1][1]],j*6)});
+  parti.forEach(function(q){if(!q)return;
+   for(var k=0;k<q.i.length;k+=3){
+    var v=[q.i[k],q.i[k+1],q.i[k+2]].map(function(j){return [q.p[j*3]*S,q.p[j*3+1]*S,q.p[j*3+2]*S]}),pt=[];
+    for(var e=0;e<3;e++){var A=v[e],B=v[(e+1)%3];if((A[1]-taglio)*(B[1]-taglio)<0){var f=(taglio-A[1])/(B[1]-A[1]);pt.push([A[0]+(B[0]-A[0])*f,A[2]+(B[2]-A[2])*f])}}
+    if(pt.length===2)segs.push(pt);
+   }});
+  var x0=1e9,x1=-1e9,z0=1e9,z1=-1e9;
+  segs.forEach(function(g){g.forEach(function(p){x0=Math.min(x0,p[0]);x1=Math.max(x1,p[0]);z0=Math.min(z0,p[1]);z1=Math.max(z1,p[1])})});
+  centro.set((x0+x1)/2,y0,(z0+z1)/2);uY.value=y0;uS.value=1;
+  var mw=(x1-x0)*.16,mh=(z1-z0)*.2;lato=Math.max(x1-x0+2*mw,z1-z0+2*mh);
+  /* quote */
+  var qx=x0-mw*.5,qz=z1+mh*.5,t=mw*.18;
+  [[[x0,qz],[x1,qz]],[[x0,qz-t],[x0,qz+t]],[[x1,qz-t],[x1,qz+t]],[[(x0+x1)/2,qz-t],[(x0+x1)/2,qz+t]],
+   [[qx,z0],[qx,z1]],[[qx-t,z0],[qx+t,z0]],[[qx-t,z1],[qx+t,z1]],[[qx-t,(z0+z1)/2],[qx+t,(z0+z1)/2]]].forEach(function(g){segs.push(g)});
+  var LP=new Float32Array(segs.length*6),ya=y0+.5;
+  segs.forEach(function(g,j){LP.set([g[0][0],ya,g[0][1],g[1][0],ya,g[1][1]],j*6)});
   var lg=new THREE.BufferGeometry();lg.setAttribute('position',new THREE.BufferAttribute(LP,3));
-  piano=new THREE.LineSegments(lg,new THREE.LineBasicMaterial({color:0xffffff,transparent:true}));
-  nseg=segs.length;[[.05,0],[0,.05],[-.05,0]].forEach(function(o){var c=new THREE.LineSegments(lg,piano.material);c.position.set(o[0],0,o[1]);piano.add(c)});sc.add(piano);
+  piano=new THREE.LineSegments(lg,new THREE.LineBasicMaterial({color:0x14201f,transparent:true,toneMapped:false}));
+  [[.04,0],[0,.04],[-.04,0],[0,-.04]].forEach(function(o){var c=new THREE.LineSegments(lg,piano.material);c.position.set(o[0],0,o[1]);piano.add(c)});
+  foglio=new THREE.Mesh(new THREE.PlaneGeometry(x1-x0+2*mw,z1-z0+2*mh),new THREE.MeshBasicMaterial({color:0xfbfaf6,transparent:true,toneMapped:false}));
+  foglio.rotation.x=-Math.PI/2;foglio.position.set(centro.x,y0+.45,centro.z);
+  sc.add(foglio);sc.add(piano);
  }
+ function liscio(a,b,x){var t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t)}
  var az=+box.dataset.az*Math.PI/180,el=+box.dataset.el*Math.PI/180,giro=0,trasc=null,extra=0,t0=performance.now(),W=0,H=0,dist=1;
- var sx=h.size[0],sy=h.size[1],sz=h.size[2];
+ var sx=h.size[0],sy=h.size[1],sz=h.size[2],f2=Math.tan(15*Math.PI/180);
  cv.onpointerdown=function(e){trasc=e.clientX;cv.setPointerCapture(e.pointerId)};
  cv.onpointermove=function(e){if(trasc!==null){extra+=(trasc-e.clientX)*.008;trasc=e.clientX}};
  cv.onpointerup=cv.onpointercancel=function(){trasc=null};
- (function giri(now){
-  requestAnimationFrame(giri);if(!visto)return;
+ var inizio=null;(function giri(now){
+  requestAnimationFrame(giri);if(!visto)return;if(inizio===null){inizio=now||performance.now();t0=inizio}
   var w=box.clientWidth,hh=box.clientHeight;
   if(w!==W||hh!==H){W=w;H=hh;R.setSize(w,hh,false);cam.aspect=w/hh;cam.updateProjectionMatrix();
-   var raggio=.5*Math.hypot(sx,sy,sz),f2=Math.tan(15*Math.PI/180);dist=raggio*(+box.dataset.d)/(f2*Math.min(1,cam.aspect*1.15))}
-  var s=((now||t0)-t0)/1000%16;
-  var att=piano?2.6:0;
-  u.value=fermo?2:Math.max(0,Math.min(1.15,(s-att)/(8-att*.4)*1.15))-(piano&&s<att?1:0);
-  if(piano){piano.geometry.setDrawRange(0,2*Math.round(nseg*(fermo?1:Math.min(1,s/2.4))));piano.material.opacity=fermo||s<4?1:Math.max(.15,1-(s-4)/3)}
-  if(s>15.4&&!fermo)u.value=1.15*(16-s)/.6;
-  var a=az+extra+(fermo?0:Math.sin((now||0)/5000)*.3);
-  cam.position.set(Math.sin(a)*Math.cos(el)*dist,Math.sin(el)*dist,Math.cos(a)*Math.cos(el)*dist);cam.lookAt(0,0,0);
+   var raggio=.5*Math.hypot(sx,sy,sz);dist=raggio*(+box.dataset.d)/(f2*Math.min(1,cam.aspect*1.15))}
+  var tempo=((now||t0)-t0)/1000,a,e=el,dd=dist;
+  if(piano){
+   var s=tempo%8,fine=liscio(7.6,8,s),k=liscio(1.1,2.7,s)*(1-fine);
+   u.value=s<1.2?-1:Math.min(1.15,(s-1.2)/2.4*1.15);
+   var op=Math.max(1-liscio(1.6,2.5,s),fine);
+   foglio.material.opacity=piano.material.opacity=op;foglio.visible=piano.visible=op>.01;
+   if(fine>0)u.value=1.15*(1-fine)-fine;
+   var alto=.5*lato/(f2*Math.min(1,cam.aspect))*1.3,giu=alto*f2*.2*(1-k);
+   a=(az+extra+Math.max(0,s-3.6)*.07)*k;
+   e=1.555+(el-1.555)*k;dd=alto+(dist*(1+.12*liscio(5.3,5.9,s)*(1-fine))-alto)*k;
+   var tx=centro.x*(1-k),ty=centro.y*(1-k)-3.4*liscio(5.3,5.9,s)*(1-fine),tz=centro.z*(1-k)-giu;
+   cam.position.set(tx+Math.sin(a)*Math.cos(e)*dd,ty+Math.sin(e)*dd,tz+Math.cos(a)*Math.cos(e)*dd);
+   cam.lookAt(tx,ty,tz);
+   var f3=s<1.3||s>7.7?0:s<3.6?1:s<5.4?2:3;
+   if(f3!==fase){fase=f3;passo.firstChild.textContent=['Ci mandi i tuoi disegni','Noi modelliamo','Modello 3D o BIM','Anche tavole e quantità'][f3];passo.classList.toggle('avanti',f3>0);carte.classList.toggle('su',f3===3)}
+  }else{
+   var s2=tempo%16;u.value=Math.min(1.15,s2/8*1.15);
+   if(s2>15.4)u.value=1.15*(16-s2)/.6;
+   a=az+extra+Math.sin((now||0)/5000)*.3;
+   cam.position.set(Math.sin(a)*Math.cos(el)*dist,Math.sin(el)*dist,Math.cos(a)*Math.cos(el)*dist);cam.lookAt(0,0,0);
+  }
   R.render(sc,cam);
   box.dataset.ok=1;
  })(t0);
