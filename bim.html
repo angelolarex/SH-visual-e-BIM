@@ -147,7 +147,7 @@ d();via();
 })();
 (function(){
 if(!window.THREE||!window.DecompressionStream)return;
-var fermo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var fermo=false;
 document.querySelectorAll('.palco').forEach(function(box){
 var cv=box.querySelector('canvas'),visto=false,pronto=false;
 new IntersectionObserver(function(e){visto=e[0].isIntersecting;if(visto&&!pronto){pronto=true;carica()}}, {rootMargin:'200px'}).observe(box);
